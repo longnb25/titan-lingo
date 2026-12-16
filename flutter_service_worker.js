@@ -3,7 +3,9 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "6ce396d63000a98844e4fe068315eea6",
+const RESOURCES = {".vercel/project.json": "35742b80f1dc711c0d631245e788a7b8",
+".vercel/README.txt": "2b13c79d37d6ed82a3255b83b6815034",
+"assets/AssetManifest.bin": "6ce396d63000a98844e4fe068315eea6",
 "assets/AssetManifest.bin.json": "5720c9b1e8a9a6cf2428177db99186f3",
 "assets/AssetManifest.json": "08e8e1d4f6de34ee61c0fcb873454a08",
 "assets/assets/chess/board/bg_arena.jpg": "f73d7c86878e8c11ee44b3fbe23758f3",
@@ -108,14 +110,14 @@ const RESOURCES = {"assets/AssetManifest.bin": "6ce396d63000a98844e4fe068315eea6
 "canvaskit/skwasm_st.wasm": "56c3973560dfcbf28ce47cebe40f3206",
 "favicon.png": "fb43ff38bb2f46cb0c51dc0a6882f681",
 "flutter.js": "76f08d47ff9f5715220992f993002504",
-"flutter_bootstrap.js": "a3c06376e8ff769998ba2da98e79c1e7",
+"flutter_bootstrap.js": "630747fa5a95a63839353f336e1e4635",
 "icons/apple-touch-icon.png": "1b5bc328a89e9298c108272a08294d3a",
 "icons/Icon-192.png": "311a0f79d3feb709050fb5320853ab42",
 "icons/Icon-512.png": "ad1f67b2b39c52fa3fd5a07126c559d8",
 "icons/Icon-maskable-192.png": "311a0f79d3feb709050fb5320853ab42",
 "icons/Icon-maskable-512.png": "ad1f67b2b39c52fa3fd5a07126c559d8",
-"index.html": "4d2785cd3c481db4a28ac18b09fdbe7d",
-"/": "4d2785cd3c481db4a28ac18b09fdbe7d",
+"index.html": "25e0772dd12689964f7d4a14fb7ecb7b",
+"/": "25e0772dd12689964f7d4a14fb7ecb7b",
 "main.dart.js": "0908589f71c706d4f7358fbedcb07726",
 "manifest.json": "11cef6dcd2900779c712614b8eafffa5",
 "version.json": "b17407d7b061352e64753e3afdf47a17"};
