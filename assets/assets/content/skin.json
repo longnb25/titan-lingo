@@ -1,0 +1,26 @@
+{
+  "appName": "Titan Lingo",
+  "tagline": "Dedicate your heart to every word!",
+  "currency": {"xp": "Merit Points", "gem": "Ice Crystals", "gas": "Gas", "streak": "Scout Streak", "freeze": "Mikasa's Scarf"},
+  "ranks": ["Cadet", "Garrison", "Military Police", "Scout", "Squad Leader", "Captain", "Deputy Commander", "Commander", "Hero of Paradis", "Legend"],
+  "walls": {"maria": "Wall Maria", "rose": "Wall Rose", "sina": "Wall Sina", "outside": "Beyond the Walls"},
+  "characters": {
+    "levi":    {"name": "Levi",    "role": "Instructor", "emoji": "🗡️", "color": "5B5FC7"},
+    "eren":    {"name": "Eren",    "role": "Fiery recruit", "emoji": "🔥", "color": "1FA37A"},
+    "mikasa":  {"name": "Mikasa",  "role": "Guardian", "emoji": "🧣", "color": "C2415B"},
+    "armin":   {"name": "Armin",   "role": "Strategist", "emoji": "📖", "color": "3B82C4"},
+    "hange":   {"name": "Hange",   "role": "Researcher", "emoji": "🔬", "color": "A0652B"},
+    "sasha":   {"name": "Sasha",   "role": "Hunter", "emoji": "🥔", "color": "D08A2E"},
+    "erwin":   {"name": "Erwin",   "role": "Commander", "emoji": "🎖️", "color": "6B6FB5"},
+    "jean":    {"name": "Jean",    "role": "Soldier", "emoji": "🐴", "color": "8A6A4A"},
+    "connie":  {"name": "Connie",  "role": "Soldier", "emoji": "😄", "color": "4E9A5A"},
+    "historia":{"name": "Historia","role": "Queen", "emoji": "👑", "color": "C9A227"}
+  },
+  "levi_lines": {
+    "welcome": ["You’re here. Let’s get to work.", "Hesitate for a second and you lose a word. Move."],
+    "correct": ["Not bad.", "Acceptable.", "Good. Keep going.", "Clean."],
+    "wrong": ["Read the explanation. Then do it properly.", "Wrong. Look closely at the answer.", "Don’t let a titan eat this one."],
+    "done": ["Mission complete. Rest a little, then come back.", "Good work today. We continue tomorrow."],
+    "nudge": ["Haven’t trained today? The room is getting dirty.", "Your streak is about to go out. One lesson is enough.", "Scouts never abandon a mission."]
+  }
+}

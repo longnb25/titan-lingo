@@ -1,0 +1,4125 @@
+{
+ "id": "en",
+ "name": "English",
+ "flag": "🇬🇧",
+ "tts": "en-US",
+ "stt": "en-US",
+ "spaced": true,
+ "exam": "IELTS",
+ "goal": "IELTS Band 7+ · A1 to C1 in 36 units",
+ "sections": [
+  {
+   "wall": "maria",
+   "title": "Foundations · A1–A2 (IELTS 3.0–4.5)",
+   "units": [
+    {
+     "id": "en1",
+     "title": "Hello!",
+     "desc": "Greetings and introducing yourself",
+     "words": [
+      {
+       "t": "hello",
+       "vi": "a word you say when you meet someone",
+       "e": "👋",
+       "r": "/həˈloʊ/"
+      },
+      {
+       "t": "goodbye",
+       "vi": "a word you say when you leave",
+       "e": "🚪",
+       "r": "/ˌɡʊdˈbaɪ/"
+      },
+      {
+       "t": "please",
+       "vi": "a polite word you add when you ask for something",
+       "e": "🙏",
+       "r": "/pliːz/"
+      },
+      {
+       "t": "thank you",
+       "vi": "words you say when someone helps you",
+       "e": "😊",
+       "r": "/ˈθæŋk juː/"
+      },
+      {
+       "t": "sorry",
+       "vi": "a word you say when you make a mistake",
+       "e": "😔",
+       "r": "/ˈsɒri/"
+      },
+      {
+       "t": "name",
+       "vi": "the word people use to call you",
+       "e": "🏷️",
+       "r": "/neɪm/"
+      },
+      {
+       "t": "friend",
+       "vi": "a person you like and know well",
+       "e": "🧑‍🤝‍🧑",
+       "r": "/frend/"
+      },
+      {
+       "t": "nice to meet you",
+       "vi": "a polite phrase for the first time you meet someone",
+       "e": "🤝"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "My name is Eren",
+       "vi": "You tell someone your name.",
+       "note": "Use **My name is** + your name. **My** shows that the name belongs to you."
+      },
+      {
+       "t": "I am from Vietnam",
+       "vi": "You say which country you come from.",
+       "note": "**I am from** + place. The short form is **I’m from**."
+      },
+      {
+       "t": "How are you today",
+       "vi": "You ask a friend how they feel.",
+       "note": "A friendly question. Typical answers: **I’m fine, thanks.** or **Not bad.**"
+      },
+      {
+       "t": "Nice to meet you",
+       "vi": "You greet someone you meet for the first time.",
+       "note": "Say it right after you hear the other person’s name."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "Hello. What is your name?",
+       "r": "Hello. What is your name?",
+       "vi": "Levi greets Eren and asks for his name."
+      },
+      {
+       "who": "eren",
+       "t": "My name is Eren. Nice to meet you.",
+       "r": "My name is Eren. Nice to meet you.",
+       "vi": "Eren says his name and is polite."
+      },
+      {
+       "who": "levi",
+       "t": "Nice to meet you too. Where are you from?",
+       "r": "Nice to meet you too. Where are you from?",
+       "vi": "Levi answers politely and asks where Eren comes from."
+      },
+      {
+       "who": "eren",
+       "t": "I am from Shiganshina.",
+       "r": "I am from Shiganshina.",
+       "vi": "Eren names his hometown."
+      },
+      {
+       "who": "levi",
+       "t": "How are you today?",
+       "r": "How are you today?",
+       "vi": "Levi asks how Eren feels."
+      },
+      {
+       "who": "eren",
+       "t": "I am fine, thank you.",
+       "r": "I am fine, thank you.",
+       "vi": "Eren says he feels good and thanks Levi."
+      }
+     ],
+     "grammar": {
+      "title": "The verb “to be”: am / is / are",
+      "body": "We use **am / is / are** to say who or what someone is, or where they are from.\n**I am** a student. · **You are** my friend. · **He / She / It is** here. · **We / They are** ready.\nMake it negative with **not**: I am **not** tired.\nMake a question by putting the verb first: **Are you** a student?\nShort forms: I’m, you’re, he’s, she’s, it’s, we’re, they’re."
+     }
+    },
+    {
+     "id": "en2",
+     "title": "Family & Daily Life",
+     "desc": "Family members and your daily routine",
+     "words": [
+      {
+       "t": "mother",
+       "vi": "your female parent",
+       "e": "👩",
+       "r": "/ˈmʌðər/"
+      },
+      {
+       "t": "father",
+       "vi": "your male parent",
+       "e": "👨",
+       "r": "/ˈfɑːðər/"
+      },
+      {
+       "t": "brother",
+       "vi": "a boy or man with the same parents as you",
+       "e": "👦",
+       "r": "/ˈbrʌðər/"
+      },
+      {
+       "t": "sister",
+       "vi": "a girl or woman with the same parents as you",
+       "e": "👧",
+       "r": "/ˈsɪstər/"
+      },
+      {
+       "t": "breakfast",
+       "vi": "the first meal of the day",
+       "e": "🍳",
+       "r": "/ˈbrekfəst/"
+      },
+      {
+       "t": "work",
+       "vi": "to do a job",
+       "e": "💼",
+       "r": "/wɜːrk/"
+      },
+      {
+       "t": "sleep",
+       "vi": "to rest with your eyes closed at night",
+       "e": "😴",
+       "r": "/sliːp/"
+      },
+      {
+       "t": "every day",
+       "vi": "each day, without missing one",
+       "e": "📅"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I wake up at six",
+       "vi": "You say what time you get up.",
+       "note": "**at** + time. We use the simple present for habits: **I wake up**."
+      },
+      {
+       "t": "She works in a hospital",
+       "vi": "You say where another person works.",
+       "note": "With he / she / it the verb adds **-s**: she work**s**."
+      },
+      {
+       "t": "I am eating breakfast",
+       "vi": "You say what you are doing right now.",
+       "note": "**am / is / are + verb-ing** = happening now."
+      },
+      {
+       "t": "Do you have a brother",
+       "vi": "You ask whether someone has a brother.",
+       "note": "Simple-present questions start with **Do / Does**."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "Do you have a brother?",
+       "r": "Do you have a brother?",
+       "vi": "Mikasa asks Eren about his family."
+      },
+      {
+       "who": "eren",
+       "t": "No, I have a sister. She is a doctor.",
+       "r": "No, I have a sister. She is a doctor.",
+       "vi": "Eren says he has a sister and tells her job."
+      },
+      {
+       "who": "mikasa",
+       "t": "What time do you wake up?",
+       "r": "What time do you wake up?",
+       "vi": "Mikasa asks about Eren’s morning habit."
+      },
+      {
+       "who": "eren",
+       "t": "I wake up at six every day.",
+       "r": "I wake up at six every day.",
+       "vi": "Eren describes his routine."
+      },
+      {
+       "who": "mikasa",
+       "t": "What are you doing now?",
+       "r": "What are you doing now?",
+       "vi": "Mikasa asks what is happening at this moment."
+      },
+      {
+       "who": "eren",
+       "t": "I am eating breakfast.",
+       "r": "I am eating breakfast.",
+       "vi": "Eren says what he is doing right now."
+      }
+     ],
+     "grammar": {
+      "title": "Present simple vs present continuous",
+      "body": "**Present simple** = habits and facts. I work. She work**s**.\n**Present continuous** = happening now. I **am working** now.\nTime clues: **every day, usually, always** → simple. **now, at the moment** → continuous.\nNegative: **do not / does not** + verb. Question: **Do / Does** + subject + verb?"
+     }
+    },
+    {
+     "id": "en3",
+     "title": "Food & Ordering",
+     "desc": "Ordering food politely",
+     "words": [
+      {
+       "t": "water",
+       "vi": "a clear liquid you drink",
+       "e": "💧",
+       "r": "/ˈwɔːtər/"
+      },
+      {
+       "t": "bread",
+       "vi": "a food made from flour and baked",
+       "e": "🍞",
+       "r": "/bred/"
+      },
+      {
+       "t": "soup",
+       "vi": "a hot liquid food",
+       "e": "🍲",
+       "r": "/suːp/"
+      },
+      {
+       "t": "potato",
+       "vi": "a round vegetable that grows under the ground",
+       "e": "🥔",
+       "r": "/pəˈteɪtoʊ/"
+      },
+      {
+       "t": "menu",
+       "vi": "a list of the food a restaurant sells",
+       "e": "📋",
+       "r": "/ˈmenjuː/"
+      },
+      {
+       "t": "bill",
+       "vi": "the paper that shows how much you must pay",
+       "e": "🧾",
+       "r": "/bɪl/"
+      },
+      {
+       "t": "delicious",
+       "vi": "tasting very good",
+       "e": "😋",
+       "r": "/dɪˈlɪʃəs/"
+      },
+      {
+       "t": "hungry",
+       "vi": "feeling that you want to eat",
+       "e": "🤤",
+       "r": "/ˈhʌŋɡri/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Can I have a glass of water",
+       "vi": "You politely ask for a drink.",
+       "note": "**Can I have…?** is a polite request. **a glass of** goes before a drink."
+      },
+      {
+       "t": "I would like some bread",
+       "vi": "You politely say what you want.",
+       "note": "**I would like** is more polite than **I want**. Use **some** before things you do not count one by one."
+      },
+      {
+       "t": "How much is it",
+       "vi": "You ask for the price.",
+       "note": "**How much** asks about price or amount."
+      },
+      {
+       "t": "The soup is delicious",
+       "vi": "You say the food tastes great.",
+       "note": "**is** links the thing (soup) and its description (delicious)."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "sasha",
+       "t": "Can I have a bowl of soup, please?",
+       "r": "Can I have a bowl of soup, please?",
+       "vi": "Sasha politely asks for soup."
+      },
+      {
+       "who": "levi",
+       "t": "Of course. Anything to drink?",
+       "r": "Of course. Anything to drink?",
+       "vi": "Levi agrees and asks about drinks."
+      },
+      {
+       "who": "sasha",
+       "t": "I would like a glass of water.",
+       "r": "I would like a glass of water.",
+       "vi": "Sasha chooses water."
+      },
+      {
+       "who": "levi",
+       "t": "Here you are.",
+       "r": "Here you are.",
+       "vi": "Levi hands her the water."
+      },
+      {
+       "who": "sasha",
+       "t": "How much is it?",
+       "r": "How much is it?",
+       "vi": "Sasha asks for the price."
+      },
+      {
+       "who": "levi",
+       "t": "It is five dollars.",
+       "r": "It is five dollars.",
+       "vi": "Levi tells her the price."
+      }
+     ],
+     "grammar": {
+      "title": "Polite requests: I would like / Can I have",
+      "body": "**I would like** + noun = I want … (more polite than **I want**).\n**Can I have** …? = May I get …? **Could I** …? is even more polite.\nExamples: I would like a coffee. · Can I have the bill, please?\nAdd **please** at the end to sound friendly."
+     }
+    },
+    {
+     "id": "en4",
+     "title": "Getting Around",
+     "desc": "Asking for and giving directions",
+     "words": [
+      {
+       "t": "station",
+       "vi": "a place where trains or buses stop",
+       "e": "🚉",
+       "r": "/ˈsteɪʃən/"
+      },
+      {
+       "t": "bank",
+       "vi": "a place where people keep their money",
+       "e": "🏦",
+       "r": "/bæŋk/"
+      },
+      {
+       "t": "street",
+       "vi": "a road in a town with buildings on it",
+       "e": "🛣️",
+       "r": "/striːt/"
+      },
+      {
+       "t": "left",
+       "vi": "the opposite of right",
+       "e": "⬅️",
+       "r": "/left/"
+      },
+      {
+       "t": "right",
+       "vi": "the opposite of left",
+       "e": "➡️",
+       "r": "/raɪt/"
+      },
+      {
+       "t": "straight",
+       "vi": "in one direction without turning",
+       "e": "⬆️",
+       "r": "/streɪt/"
+      },
+      {
+       "t": "bus",
+       "vi": "a large vehicle that carries many people",
+       "e": "🚌",
+       "r": "/bʌs/"
+      },
+      {
+       "t": "far",
+       "vi": "a long way away",
+       "e": "📏",
+       "r": "/fɑːr/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Where is the station",
+       "vi": "You ask where a place is.",
+       "note": "**Where is** + the place? Answers: **It is next to…** / **Go straight.**"
+      },
+      {
+       "t": "Turn left at the bank",
+       "vi": "You tell someone which way to turn.",
+       "note": "A command starts with the verb: **Turn**, **Go**. **at** + landmark."
+      },
+      {
+       "t": "Go straight for ten minutes",
+       "vi": "You say how long to keep walking.",
+       "note": "**for** + time = how long."
+      },
+      {
+       "t": "Is it far from here",
+       "vi": "You ask about the distance.",
+       "note": "**Is it far?** can be answered with **No, it is close.**"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "armin",
+       "t": "Excuse me, where is the station?",
+       "r": "Excuse me, where is the station?",
+       "vi": "Armin politely asks the way."
+      },
+      {
+       "who": "jean",
+       "t": "Go straight and turn left at the bank.",
+       "r": "Go straight and turn left at the bank.",
+       "vi": "Jean gives two directions."
+      },
+      {
+       "who": "armin",
+       "t": "Is it far from here?",
+       "r": "Is it far from here?",
+       "vi": "Armin asks about the distance."
+      },
+      {
+       "who": "jean",
+       "t": "No, it is ten minutes on foot.",
+       "r": "No, it is ten minutes on foot.",
+       "vi": "Jean says it is a short walk."
+      },
+      {
+       "who": "armin",
+       "t": "Thank you very much.",
+       "r": "Thank you very much.",
+       "vi": "Armin thanks him."
+      },
+      {
+       "who": "jean",
+       "t": "You are welcome.",
+       "r": "You are welcome.",
+       "vi": "Jean answers politely."
+      }
+     ],
+     "grammar": {
+      "title": "Imperatives and place prepositions",
+      "body": "Give directions with the base verb: **Turn** left. **Go** straight. Add **please** to be polite.\n**at** the bank (a point) · **on** the street (a surface) · **in** the city (inside an area).\n**next to** = beside. **opposite** = on the other side."
+     }
+    },
+    {
+     "id": "en5",
+     "title": "Shopping",
+     "desc": "Prices and comparing things",
+     "words": [
+      {
+       "t": "cheap",
+       "vi": "not costing much money",
+       "e": "🏷️",
+       "r": "/tʃiːp/"
+      },
+      {
+       "t": "expensive",
+       "vi": "costing a lot of money",
+       "e": "💰",
+       "r": "/ɪkˈspensɪv/"
+      },
+      {
+       "t": "jacket",
+       "vi": "a short coat",
+       "e": "🧥",
+       "r": "/ˈdʒækɪt/"
+      },
+      {
+       "t": "shoes",
+       "vi": "things you wear on your feet",
+       "e": "👟",
+       "r": "/ʃuːz/"
+      },
+      {
+       "t": "size",
+       "vi": "how big or small something is",
+       "e": "📐",
+       "r": "/saɪz/"
+      },
+      {
+       "t": "discount",
+       "vi": "a lower price than usual",
+       "e": "🔖",
+       "r": "/ˈdɪskaʊnt/"
+      },
+      {
+       "t": "pay",
+       "vi": "to give money for something",
+       "e": "💳",
+       "r": "/peɪ/"
+      },
+      {
+       "t": "bag",
+       "vi": "a container you use to carry things",
+       "e": "👜",
+       "r": "/bæɡ/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "This jacket is too expensive",
+       "vi": "You say the price is too high.",
+       "note": "**too** + adjective = more than you want."
+      },
+      {
+       "t": "That one is cheaper than this one",
+       "vi": "You compare two prices.",
+       "note": "Short adjective + **-er** + **than**: cheap → cheap**er than**."
+      },
+      {
+       "t": "Do you have a bigger size",
+       "vi": "You ask for a larger size.",
+       "note": "big → big**ger** (double the last letter)."
+      },
+      {
+       "t": "I will take this one",
+       "vi": "You decide to buy it.",
+       "note": "**I will take** is what customers say when they choose."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "historia",
+       "t": "How much is this jacket?",
+       "r": "How much is this jacket?",
+       "vi": "Historia asks the price."
+      },
+      {
+       "who": "connie",
+       "t": "It is forty dollars.",
+       "r": "It is forty dollars.",
+       "vi": "Connie tells her the price."
+      },
+      {
+       "who": "historia",
+       "t": "That one is cheaper than this one.",
+       "r": "That one is cheaper than this one.",
+       "vi": "Historia compares it with another jacket."
+      },
+      {
+       "who": "connie",
+       "t": "Yes, but this one is better quality.",
+       "r": "Yes, but this one is better quality.",
+       "vi": "Connie explains why the first costs more."
+      },
+      {
+       "who": "historia",
+       "t": "I will take this one.",
+       "r": "I will take this one.",
+       "vi": "Historia decides."
+      },
+      {
+       "who": "connie",
+       "t": "Do you want a bag?",
+       "r": "Do you want a bag?",
+       "vi": "Connie offers a bag."
+      }
+     ],
+     "grammar": {
+      "title": "Comparatives and superlatives",
+      "body": "Short adjectives: **-er than** (cheap**er than**). The most: **the -est** (the cheap**est**).\nLong adjectives: **more … than** (**more expensive than**). The most: **the most …**.\nIrregular: good → **better** → **the best**; bad → **worse** → **the worst**."
+     }
+    },
+    {
+     "id": "en6",
+     "title": "Last Weekend",
+     "desc": "Talking about the past",
+     "words": [
+      {
+       "t": "weekend",
+       "vi": "Saturday and Sunday",
+       "e": "🎉",
+       "r": "/ˌwiːkˈend/"
+      },
+      {
+       "t": "yesterday",
+       "vi": "the day before today",
+       "e": "⏪",
+       "r": "/ˈjestərdeɪ/"
+      },
+      {
+       "t": "visit",
+       "vi": "to go and see a person or place",
+       "e": "🏠",
+       "r": "/ˈvɪzɪt/"
+      },
+      {
+       "t": "cook",
+       "vi": "to make food hot and ready to eat",
+       "e": "👨‍🍳",
+       "r": "/kʊk/"
+      },
+      {
+       "t": "travel",
+       "vi": "to go from one place to another",
+       "e": "✈️",
+       "r": "/ˈtrævəl/"
+      },
+      {
+       "t": "lake",
+       "vi": "a large area of water with land around it",
+       "e": "🏞️",
+       "r": "/leɪk/"
+      },
+      {
+       "t": "together",
+       "vi": "with each other",
+       "e": "🤝",
+       "r": "/təˈɡeðər/"
+      },
+      {
+       "t": "enjoy",
+       "vi": "to like something while you do it",
+       "e": "😊",
+       "r": "/ɪnˈdʒɔɪ/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I visited my grandmother",
+       "vi": "You say who you saw last weekend.",
+       "note": "Regular past verbs end in **-ed**: visit → visit**ed**."
+      },
+      {
+       "t": "We cooked dinner together",
+       "vi": "You say what you did with someone.",
+       "note": "cook → cook**ed**. **together** = with each other."
+      },
+      {
+       "t": "I went to the lake yesterday",
+       "vi": "You say where you went.",
+       "note": "**go** is irregular: go → **went**."
+      },
+      {
+       "t": "Did you have a good time",
+       "vi": "You ask if someone enjoyed it.",
+       "note": "Past questions use **Did** + base verb: **Did** you **have**…?"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "eren",
+       "t": "What did you do last weekend?",
+       "r": "What did you do last weekend?",
+       "vi": "Eren asks about the past weekend."
+      },
+      {
+       "who": "mikasa",
+       "t": "I visited my grandmother.",
+       "r": "I visited my grandmother.",
+       "vi": "Mikasa says whom she visited."
+      },
+      {
+       "who": "eren",
+       "t": "Did you have a good time?",
+       "r": "Did you have a good time?",
+       "vi": "Eren asks if she enjoyed it."
+      },
+      {
+       "who": "mikasa",
+       "t": "Yes, we cooked dinner together.",
+       "r": "Yes, we cooked dinner together.",
+       "vi": "Mikasa says what they did."
+      },
+      {
+       "who": "eren",
+       "t": "Where did you go on Sunday?",
+       "r": "Where did you go on Sunday?",
+       "vi": "Eren asks about Sunday."
+      },
+      {
+       "who": "mikasa",
+       "t": "I went to the lake with my friends.",
+       "r": "I went to the lake with my friends.",
+       "vi": "Mikasa names the place and who she was with."
+      }
+     ],
+     "grammar": {
+      "title": "The past simple",
+      "body": "Regular verbs add **-ed**: visit → visit**ed**, cook → cook**ed**.\nIrregular verbs change: go → **went**, have → **had**, eat → **ate**, see → **saw**.\nNegative and question use **did** + base verb: I **did not go**. **Did** you **go**?"
+     }
+    },
+    {
+     "id": "en7",
+     "title": "Numbers & Time",
+     "desc": "Numbers, clock time and dates",
+     "words": [
+      {
+       "t": "twenty",
+       "vi": "the number 20",
+       "e": "2️⃣",
+       "r": "/ˈtwenti/"
+      },
+      {
+       "t": "hundred",
+       "vi": "the number 100",
+       "e": "💯",
+       "r": "/ˈhʌndrəd/"
+      },
+      {
+       "t": "o’clock",
+       "vi": "used with an hour: exactly on the hour",
+       "e": "🕒",
+       "r": "/əˈklɒk/"
+      },
+      {
+       "t": "half past",
+       "vi": "thirty minutes after the hour",
+       "e": "🕧"
+      },
+      {
+       "t": "quarter",
+       "vi": "one of four equal parts; 15 minutes",
+       "e": "🍰",
+       "r": "/ˈkwɔːtər/"
+      },
+      {
+       "t": "date",
+       "vi": "the day of the month, like May 5th",
+       "e": "📅",
+       "r": "/deɪt/"
+      },
+      {
+       "t": "Monday",
+       "vi": "the first day of the working week",
+       "e": "📆",
+       "r": "/ˈmʌndeɪ/"
+      },
+      {
+       "t": "birthday",
+       "vi": "the day each year when you were born",
+       "e": "🎂",
+       "r": "/ˈbɜːrθdeɪ/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "What time is it",
+       "vi": "You ask for the time.",
+       "note": "**What time is it?** → **It is three o’clock.** / **It’s half past two.**"
+      },
+      {
+       "t": "The meeting starts at nine thirty",
+       "vi": "You give a start time.",
+       "note": "Use **at** + clock time: at nine, at 9:30."
+      },
+      {
+       "t": "My birthday is on the fifth of May",
+       "vi": "You give a date.",
+       "note": "Use **on** + day or date: on Monday, on May 5th."
+      },
+      {
+       "t": "I have three hundred and twenty books",
+       "vi": "You say a large number.",
+       "note": "In British English we say **and** after hundred."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "What time is it?",
+       "r": "What time is it?",
+       "vi": "Mikasa asks for the time."
+      },
+      {
+       "who": "armin",
+       "t": "It is half past three.",
+       "r": "It is half past three.",
+       "vi": "Armin says it is 3:30."
+      },
+      {
+       "who": "mikasa",
+       "t": "When is the exam?",
+       "r": "When is the exam?",
+       "vi": "Mikasa asks for the date."
+      },
+      {
+       "who": "armin",
+       "t": "It is on Friday at nine o’clock.",
+       "r": "It is on Friday at nine o’clock.",
+       "vi": "Armin gives day and time."
+      },
+      {
+       "who": "mikasa",
+       "t": "And your birthday?",
+       "r": "And your birthday?",
+       "vi": "Mikasa changes the topic."
+      },
+      {
+       "who": "armin",
+       "t": "It is on the second of June.",
+       "r": "It is on the second of June.",
+       "vi": "Armin gives his birthday."
+      }
+     ],
+     "grammar": {
+      "title": "Prepositions of time: at / on / in",
+      "body": "**at** + clock time or a point: at 5 o’clock, at night, at the weekend.\n**on** + days and dates: on Monday, on 5 May, on my birthday.\n**in** + months, years, seasons, parts of the day: in June, in 2024, in winter, in the morning.\nSay times like this: 3:00 = three o’clock · 3:15 = a quarter past three · 3:30 = half past three · 3:45 = a quarter to four."
+     }
+    },
+    {
+     "id": "en8",
+     "title": "Weather & Seasons",
+     "desc": "Describing the weather and seasons",
+     "words": [
+      {
+       "t": "sunny",
+       "vi": "with a lot of sun",
+       "e": "☀️",
+       "r": "/ˈsʌni/"
+      },
+      {
+       "t": "rainy",
+       "vi": "with a lot of rain",
+       "e": "🌧️",
+       "r": "/ˈreɪni/"
+      },
+      {
+       "t": "cloudy",
+       "vi": "with many clouds in the sky",
+       "e": "☁️",
+       "r": "/ˈklaʊdi/"
+      },
+      {
+       "t": "windy",
+       "vi": "with a lot of wind",
+       "e": "💨",
+       "r": "/ˈwɪndi/"
+      },
+      {
+       "t": "snow",
+       "vi": "soft white frozen rain",
+       "e": "❄️",
+       "r": "/snoʊ/"
+      },
+      {
+       "t": "hot",
+       "vi": "having a high temperature",
+       "e": "🥵",
+       "r": "/hɒt/"
+      },
+      {
+       "t": "cold",
+       "vi": "having a low temperature",
+       "e": "🥶",
+       "r": "/koʊld/"
+      },
+      {
+       "t": "umbrella",
+       "vi": "a tool you hold over your head in the rain",
+       "e": "☂️",
+       "r": "/ʌmˈbrelə/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "It is sunny today",
+       "vi": "You describe today’s weather.",
+       "note": "For weather we use **it is** + adjective."
+      },
+      {
+       "t": "What is the weather like",
+       "vi": "You ask about the weather.",
+       "note": "**What is … like?** asks for a description."
+      },
+      {
+       "t": "It rained all day yesterday",
+       "vi": "You talk about past weather.",
+       "note": "rain → rain**ed** (regular past)."
+      },
+      {
+       "t": "I like winter because I love snow",
+       "vi": "You give a reason.",
+       "note": "**because** + reason answers the question **why**."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "eren",
+       "t": "What is the weather like today?",
+       "r": "What is the weather like today?",
+       "vi": "Eren asks about the weather."
+      },
+      {
+       "who": "sasha",
+       "t": "It is cold and windy.",
+       "r": "It is cold and windy.",
+       "vi": "Sasha describes it."
+      },
+      {
+       "who": "eren",
+       "t": "Do you have an umbrella?",
+       "r": "Do you have an umbrella?",
+       "vi": "Eren asks about an umbrella."
+      },
+      {
+       "who": "sasha",
+       "t": "No, but it is not raining now.",
+       "r": "No, but it is not raining now.",
+       "vi": "Sasha says no rain right now."
+      },
+      {
+       "who": "eren",
+       "t": "Which season do you like?",
+       "r": "Which season do you like?",
+       "vi": "Eren asks about seasons."
+      },
+      {
+       "who": "sasha",
+       "t": "I like summer because it is sunny.",
+       "r": "I like summer because it is sunny.",
+       "vi": "Sasha gives a reason."
+      }
+     ],
+     "grammar": {
+      "title": "Weather: it is / it’s + adjective, and because",
+      "body": "Talk about weather with **it**: **It is** sunny. **It is** raining. **It’s** getting colder.\nAsk: **What’s the weather like?** or **How is the weather?**\nGive reasons with **because**: I stay at home **because** it is cold.\nSeasons: spring, summer, autumn (US: fall), winter. Use **in**: in summer."
+     }
+    },
+    {
+     "id": "en9",
+     "title": "Health & Body",
+     "desc": "Body parts and feeling ill",
+     "words": [
+      {
+       "t": "headache",
+       "vi": "a pain in your head",
+       "e": "🤕",
+       "r": "/ˈhedeɪk/"
+      },
+      {
+       "t": "fever",
+       "vi": "a high body temperature when you are ill",
+       "e": "🤒",
+       "r": "/ˈfiːvər/"
+      },
+      {
+       "t": "cough",
+       "vi": "to push air out of your throat noisily",
+       "e": "😷",
+       "r": "/kɒf/"
+      },
+      {
+       "t": "doctor",
+       "vi": "a person who treats ill people",
+       "e": "👩‍⚕️",
+       "r": "/ˈdɒktər/"
+      },
+      {
+       "t": "medicine",
+       "vi": "something you take to get better",
+       "e": "💊",
+       "r": "/ˈmedsən/"
+      },
+      {
+       "t": "stomach",
+       "vi": "the part of the body where food goes",
+       "e": "🫃",
+       "r": "/ˈstʌmək/"
+      },
+      {
+       "t": "rest",
+       "vi": "to relax and not work",
+       "e": "🛌",
+       "r": "/rest/"
+      },
+      {
+       "t": "healthy",
+       "vi": "in good health",
+       "e": "🥗",
+       "r": "/ˈhelθi/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I have a headache",
+       "vi": "You say what hurts.",
+       "note": "Use **have a** + illness: have a cold, have a fever."
+      },
+      {
+       "t": "You should see a doctor",
+       "vi": "You give advice.",
+       "note": "**should** + base verb = advice."
+      },
+      {
+       "t": "My stomach hurts",
+       "vi": "You say where it hurts.",
+       "note": "**hurt** is the same in present and past."
+      },
+      {
+       "t": "Take this medicine twice a day",
+       "vi": "You give a medical instruction.",
+       "note": "**twice a day** = two times each day."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "What is the matter?",
+       "r": "What is the matter?",
+       "vi": "Hange asks what is wrong."
+      },
+      {
+       "who": "connie",
+       "t": "I have a headache and a fever.",
+       "r": "I have a headache and a fever.",
+       "vi": "Connie lists symptoms."
+      },
+      {
+       "who": "hange",
+       "t": "You should rest and drink water.",
+       "r": "You should rest and drink water.",
+       "vi": "Hange gives advice."
+      },
+      {
+       "who": "connie",
+       "t": "Should I take medicine?",
+       "r": "Should I take medicine?",
+       "vi": "Connie asks about medicine."
+      },
+      {
+       "who": "hange",
+       "t": "Yes, take this twice a day.",
+       "r": "Yes, take this twice a day.",
+       "vi": "Hange gives instructions."
+      },
+      {
+       "who": "connie",
+       "t": "Thank you, doctor.",
+       "r": "Thank you, doctor.",
+       "vi": "Connie thanks her."
+      }
+     ],
+     "grammar": {
+      "title": "Giving advice with should / shouldn’t",
+      "body": "**should** + base verb: You **should rest**. (good idea)\n**shouldn’t** + base verb: You **shouldn’t work** today. (bad idea)\nQuestion: **Should I** take medicine? Answer: Yes, you should. / No, you shouldn’t.\nOther advice phrases: **Why don’t you…?**, **You’d better…**"
+     }
+    },
+    {
+     "id": "en10",
+     "title": "Hobbies & Free Time",
+     "desc": "Talking about what you like to do",
+     "words": [
+      {
+       "t": "hobby",
+       "vi": "something you enjoy doing in your free time",
+       "e": "🎨",
+       "r": "/ˈhɒbi/"
+      },
+      {
+       "t": "music",
+       "vi": "sounds that people sing or play",
+       "e": "🎵",
+       "r": "/ˈmjuːzɪk/"
+      },
+      {
+       "t": "swim",
+       "vi": "to move through water",
+       "e": "🏊",
+       "r": "/swɪm/"
+      },
+      {
+       "t": "read",
+       "vi": "to look at words and understand them",
+       "e": "📖",
+       "r": "/riːd/"
+      },
+      {
+       "t": "draw",
+       "vi": "to make a picture with a pencil",
+       "e": "✏️",
+       "r": "/drɔː/"
+      },
+      {
+       "t": "football",
+       "vi": "a game where two teams kick a ball",
+       "e": "⚽",
+       "r": "/ˈfʊtbɔːl/"
+      },
+      {
+       "t": "often",
+       "vi": "many times; frequently",
+       "e": "🔁",
+       "r": "/ˈɒfən/"
+      },
+      {
+       "t": "never",
+       "vi": "not at any time",
+       "e": "🚫",
+       "r": "/ˈnevər/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I enjoy reading novels",
+       "vi": "You say an activity you like.",
+       "note": "**enjoy** + verb-ing: enjoy reading, enjoy swimming."
+      },
+      {
+       "t": "She often plays football on Sundays",
+       "vi": "You talk about a habit.",
+       "note": "Frequency words (often, never) go **before** the main verb."
+      },
+      {
+       "t": "I am interested in music",
+       "vi": "You say what interests you.",
+       "note": "**interested in** + noun or verb-ing."
+      },
+      {
+       "t": "What do you do in your free time",
+       "vi": "You ask about free time.",
+       "note": "A natural way to start a hobby chat."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "jean",
+       "t": "What do you do in your free time?",
+       "r": "What do you do in your free time?",
+       "vi": "Jean asks about free time."
+      },
+      {
+       "who": "historia",
+       "t": "I enjoy reading and drawing.",
+       "r": "I enjoy reading and drawing.",
+       "vi": "Historia names two hobbies."
+      },
+      {
+       "who": "jean",
+       "t": "How often do you draw?",
+       "r": "How often do you draw?",
+       "vi": "Jean asks about frequency."
+      },
+      {
+       "who": "historia",
+       "t": "I draw almost every day.",
+       "r": "I draw almost every day.",
+       "vi": "Historia answers."
+      },
+      {
+       "who": "jean",
+       "t": "I never draw, but I play football.",
+       "r": "I never draw, but I play football.",
+       "vi": "Jean shares his own hobby."
+      },
+      {
+       "who": "historia",
+       "t": "That sounds fun!",
+       "r": "That sounds fun!",
+       "vi": "Historia reacts."
+      }
+     ],
+     "grammar": {
+      "title": "Likes, dislikes and adverbs of frequency",
+      "body": "**like / love / enjoy / hate** + verb-ing: I **enjoy swimming**. She **hates cooking**.\nFrequency: always (100%) · usually · often · sometimes · rarely · never (0%).\nPosition: **before** the main verb (I **often** read) but **after** be (I am **always** tired).\nAsk: **How often do you…?** → once a week, twice a month, every day."
+     }
+    },
+    {
+     "id": "en11",
+     "title": "Home & Housing",
+     "desc": "Rooms, furniture and where things are",
+     "words": [
+      {
+       "t": "kitchen",
+       "vi": "the room where you cook",
+       "e": "🍳",
+       "r": "/ˈkɪtʃɪn/"
+      },
+      {
+       "t": "bedroom",
+       "vi": "the room where you sleep",
+       "e": "🛏️",
+       "r": "/ˈbedruːm/"
+      },
+      {
+       "t": "sofa",
+       "vi": "a soft seat for two or three people",
+       "e": "🛋️",
+       "r": "/ˈsoʊfə/"
+      },
+      {
+       "t": "apartment",
+       "vi": "a set of rooms on one floor of a building",
+       "e": "🏢",
+       "r": "/əˈpɑːrtmənt/"
+      },
+      {
+       "t": "rent",
+       "vi": "money you pay regularly to live in a place",
+       "e": "🔑",
+       "r": "/rent/"
+      },
+      {
+       "t": "neighbour",
+       "vi": "a person who lives near you",
+       "e": "🏘️",
+       "r": "/ˈneɪbər/"
+      },
+      {
+       "t": "between",
+       "vi": "in the middle of two things",
+       "e": "↔️",
+       "r": "/bɪˈtwiːn/"
+      },
+      {
+       "t": "behind",
+       "vi": "at the back of something",
+       "e": "🔙",
+       "r": "/bɪˈhaɪnd/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "There is a sofa in the living room",
+       "vi": "You describe what is in a room.",
+       "note": "**There is** + one thing. **There are** + many things."
+      },
+      {
+       "t": "The kitchen is between the bedroom and the bathroom",
+       "vi": "You say where something is.",
+       "note": "**between A and B** = in the middle of A and B."
+      },
+      {
+       "t": "How much is the rent",
+       "vi": "You ask about the price of renting.",
+       "note": "**rent** can be a noun (the rent) or a verb (to rent)."
+      },
+      {
+       "t": "I live in a small apartment",
+       "vi": "You describe your home.",
+       "note": "**live in** + place; **a small apartment** = adjective before noun."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "connie",
+       "t": "Do you live in a house?",
+       "r": "Do you live in a house?",
+       "vi": "Connie asks about the home."
+      },
+      {
+       "who": "mikasa",
+       "t": "No, I live in a small apartment.",
+       "r": "No, I live in a small apartment.",
+       "vi": "Mikasa says it is a flat."
+      },
+      {
+       "who": "connie",
+       "t": "How many rooms are there?",
+       "r": "How many rooms are there?",
+       "vi": "Connie asks about rooms."
+      },
+      {
+       "who": "mikasa",
+       "t": "There are two bedrooms and a kitchen.",
+       "r": "There are two bedrooms and a kitchen.",
+       "vi": "Mikasa lists rooms."
+      },
+      {
+       "who": "connie",
+       "t": "Is it near the station?",
+       "r": "Is it near the station?",
+       "vi": "Connie asks about location."
+      },
+      {
+       "who": "mikasa",
+       "t": "Yes, it is behind the bank.",
+       "r": "Yes, it is behind the bank.",
+       "vi": "Mikasa places it."
+      }
+     ],
+     "grammar": {
+      "title": "There is / There are, and prepositions of place",
+      "body": "**There is** a sofa. (singular) · **There are** two chairs. (plural)\nNegative: **There isn’t** a TV. / **There aren’t** any windows. Question: **Is there** a garden?\nPlace words: in, on, under, next to, between, behind, in front of, opposite.\nUse **some** in positive sentences and **any** in negatives and questions."
+     }
+    },
+    {
+     "id": "en12",
+     "title": "Jobs & Study",
+     "desc": "Jobs, school subjects and daily duties",
+     "words": [
+      {
+       "t": "engineer",
+       "vi": "a person who designs or builds machines or structures",
+       "e": "👷",
+       "r": "/ˌendʒɪˈnɪr/"
+      },
+      {
+       "t": "nurse",
+       "vi": "a person who takes care of ill people",
+       "e": "👩‍⚕️",
+       "r": "/nɜːrs/"
+      },
+      {
+       "t": "subject",
+       "vi": "an area of study at school",
+       "e": "📚",
+       "r": "/ˈsʌbdʒɪkt/"
+      },
+      {
+       "t": "homework",
+       "vi": "schoolwork that you do at home",
+       "e": "📝",
+       "r": "/ˈhoʊmwɜːrk/"
+      },
+      {
+       "t": "exam",
+       "vi": "a formal test of what you know",
+       "e": "📋",
+       "r": "/ɪɡˈzæm/"
+      },
+      {
+       "t": "salary",
+       "vi": "the money you get for your job",
+       "e": "💵",
+       "r": "/ˈsæləri/"
+      },
+      {
+       "t": "colleague",
+       "vi": "a person you work with",
+       "e": "🧑‍💼",
+       "r": "/ˈkɒliːɡ/"
+      },
+      {
+       "t": "deadline",
+       "vi": "the last time you can finish something",
+       "e": "⏰",
+       "r": "/ˈdedlaɪn/"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I want to be an engineer",
+       "vi": "You say your future job.",
+       "note": "**want to be** + job; use **a / an** before a job."
+      },
+      {
+       "t": "She has to finish her homework",
+       "vi": "You say a duty.",
+       "note": "**have to / has to** = it is necessary."
+      },
+      {
+       "t": "What does your father do",
+       "vi": "You ask about someone’s job.",
+       "note": "**What do you do?** = What is your job?"
+      },
+      {
+       "t": "The deadline is next Friday",
+       "vi": "You give a due date.",
+       "note": "**next** + day = the coming one."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "What do you do?",
+       "r": "What do you do?",
+       "vi": "Erwin asks about the job."
+      },
+      {
+       "who": "armin",
+       "t": "I am a student. I study history.",
+       "r": "I am a student. I study history.",
+       "vi": "Armin says he is a student."
+      },
+      {
+       "who": "erwin",
+       "t": "Do you have a lot of homework?",
+       "r": "Do you have a lot of homework?",
+       "vi": "Erwin asks about homework."
+      },
+      {
+       "who": "armin",
+       "t": "Yes, I have to write an essay.",
+       "r": "Yes, I have to write an essay.",
+       "vi": "Armin names a duty."
+      },
+      {
+       "who": "erwin",
+       "t": "When is the deadline?",
+       "r": "When is the deadline?",
+       "vi": "Erwin asks for the date."
+      },
+      {
+       "who": "armin",
+       "t": "It is next Friday.",
+       "r": "It is next Friday.",
+       "vi": "Armin gives the date."
+      }
+     ],
+     "grammar": {
+      "title": "have to / must and want to",
+      "body": "**have to / has to** + base verb: I **have to** work. She **has to** study. (necessary, from outside)\nNegative: **don’t have to** = not necessary (it is OK not to do it).\n**must** is stronger and personal: I **must** call my mother.\n**want to** + verb: I **want to** be a nurse. **would like to** is more polite."
+     }
+    }
+   ]
+  },
+  {
+   "wall": "rose",
+   "title": "Intermediate · B1 (IELTS 5.0–5.5)",
+   "units": [
+    {
+     "id": "en13",
+     "title": "Future Plans",
+     "desc": "Plans, predictions and promises",
+     "words": [
+      {
+       "t": "plan",
+       "vi": "something you have decided to do",
+       "e": "🗺️"
+      },
+      {
+       "t": "decide",
+       "vi": "to choose after thinking",
+       "e": "🤔"
+      },
+      {
+       "t": "probably",
+       "vi": "very likely",
+       "e": "🎲"
+      },
+      {
+       "t": "perhaps",
+       "vi": "maybe",
+       "e": "❓"
+      },
+      {
+       "t": "promise",
+       "vi": "to say that you will definitely do something",
+       "e": "🤞"
+      },
+      {
+       "t": "appointment",
+       "vi": "a planned meeting at a fixed time",
+       "e": "📅"
+      },
+      {
+       "t": "prepare",
+       "vi": "to get ready for something",
+       "e": "🧳"
+      },
+      {
+       "t": "graduate",
+       "vi": "to finish your studies at a school or university",
+       "e": "🎓"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I am going to study abroad next year",
+       "vi": "You talk about a plan.",
+       "note": "**be going to** + verb = a plan you already decided."
+      },
+      {
+       "t": "I think it will rain tomorrow",
+       "vi": "You make a prediction.",
+       "note": "**will** + verb is for predictions and quick decisions."
+      },
+      {
+       "t": "I will help you with your bags",
+       "vi": "You offer help.",
+       "note": "Offers and promises use **will**."
+      },
+      {
+       "t": "We are meeting at six this evening",
+       "vi": "You talk about a fixed arrangement.",
+       "note": "**Present continuous** for arrangements with a time."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "eren",
+       "t": "What are you going to do after graduation?",
+       "r": "What are you going to do after graduation?",
+       "vi": "Eren asks about plans."
+      },
+      {
+       "who": "armin",
+       "t": "I am going to travel and then find a job.",
+       "r": "I am going to travel and then find a job.",
+       "vi": "Armin shares plans."
+      },
+      {
+       "who": "eren",
+       "t": "Do you think you will find one quickly?",
+       "r": "Do you think you will find one quickly?",
+       "vi": "Eren asks for a prediction."
+      },
+      {
+       "who": "armin",
+       "t": "Probably. I will start looking next month.",
+       "r": "Probably. I will start looking next month.",
+       "vi": "Armin predicts and promises."
+      },
+      {
+       "who": "eren",
+       "t": "I will help you prepare your CV.",
+       "r": "I will help you prepare your CV.",
+       "vi": "Eren offers help."
+      },
+      {
+       "who": "armin",
+       "t": "Thanks! Are we meeting on Friday?",
+       "r": "Thanks! Are we meeting on Friday?",
+       "vi": "Armin checks the arrangement."
+      }
+     ],
+     "grammar": {
+      "title": "Future forms: will, be going to, present continuous",
+      "body": "**will** → predictions, promises, instant decisions: *I’ll answer the phone.*\n**be going to** → plans and evidence now: *Look at those clouds. It’s going to rain.*\n**present continuous** → fixed arrangements: *I’m seeing the dentist at 4.*\nDo not use **will** after time words like **when / if / as soon as**: *I’ll call you when I arrive.*"
+     }
+    },
+    {
+     "id": "en14",
+     "title": "Experiences",
+     "desc": "Present perfect: life experiences and recent news",
+     "words": [
+      {
+       "t": "ever",
+       "vi": "at any time in your life",
+       "e": "♾️"
+      },
+      {
+       "t": "never",
+       "vi": "not at any time",
+       "e": "🚫"
+      },
+      {
+       "t": "already",
+       "vi": "before now; earlier than expected",
+       "e": "✅"
+      },
+      {
+       "t": "yet",
+       "vi": "until now (in questions and negatives)",
+       "e": "⏳"
+      },
+      {
+       "t": "experience",
+       "vi": "something that has happened to you",
+       "e": "🌟"
+      },
+      {
+       "t": "abroad",
+       "vi": "in or to a foreign country",
+       "e": "✈️"
+      },
+      {
+       "t": "just",
+       "vi": "a very short time ago",
+       "e": "⚡"
+      },
+      {
+       "t": "recently",
+       "vi": "not long ago",
+       "e": "🆕"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I have visited Japan twice",
+       "vi": "You say a life experience.",
+       "note": "**have / has + past participle** (visited, seen, been)."
+      },
+      {
+       "t": "Have you ever eaten sushi",
+       "vi": "You ask about experience.",
+       "note": "**Have you ever…?** → Yes, I have. / No, I haven’t."
+      },
+      {
+       "t": "She has just finished her work",
+       "vi": "You say something happened a moment ago.",
+       "note": "**just** goes between have/has and the participle."
+      },
+      {
+       "t": "I haven’t seen that film yet",
+       "vi": "You say something is not done so far.",
+       "note": "**yet** goes at the end of questions and negatives."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "Have you ever been abroad?",
+       "r": "Have you ever been abroad?",
+       "vi": "Mikasa asks about travel."
+      },
+      {
+       "who": "jean",
+       "t": "Yes, I have visited Japan twice.",
+       "r": "Yes, I have visited Japan twice.",
+       "vi": "Jean gives experience."
+      },
+      {
+       "who": "mikasa",
+       "t": "Have you tried sushi yet?",
+       "r": "Have you tried sushi yet?",
+       "vi": "Mikasa asks if he has tried it."
+      },
+      {
+       "who": "jean",
+       "t": "Yes, I have already eaten it many times.",
+       "r": "Yes, I have already eaten it many times.",
+       "vi": "Jean says he has."
+      },
+      {
+       "who": "mikasa",
+       "t": "I have never travelled alone.",
+       "r": "I have never travelled alone.",
+       "vi": "Mikasa shares."
+      },
+      {
+       "who": "jean",
+       "t": "You should try. It is great!",
+       "r": "You should try. It is great!",
+       "vi": "Jean encourages."
+      }
+     ],
+     "grammar": {
+      "title": "Present perfect vs past simple",
+      "body": "**Present perfect** (have/has + past participle): experience or result **without a finished time**: *I have lost my keys.*\n**Past simple**: finished time given: *I lost my keys yesterday.*\nSignal words for present perfect: **ever, never, already, yet, just, recently, so far, for, since**.\n**for** + period (for two years) · **since** + starting point (since 2020)."
+     }
+    },
+    {
+     "id": "en15",
+     "title": "Travel & Booking",
+     "desc": "Planning a trip, tickets and hotels",
+     "words": [
+      {
+       "t": "reservation",
+       "vi": "an arrangement to keep a room or seat for you",
+       "e": "🏨"
+      },
+      {
+       "t": "luggage",
+       "vi": "bags and cases that you take on a journey",
+       "e": "🧳"
+      },
+      {
+       "t": "passport",
+       "vi": "an official document for travelling abroad",
+       "e": "🛂"
+      },
+      {
+       "t": "departure",
+       "vi": "the time when a plane or train leaves",
+       "e": "🛫"
+      },
+      {
+       "t": "delay",
+       "vi": "to make something late",
+       "e": "⏱️"
+      },
+      {
+       "t": "single",
+       "vi": "a ticket for one direction only",
+       "e": "🎫"
+      },
+      {
+       "t": "available",
+       "vi": "free to use or buy",
+       "e": "✅"
+      },
+      {
+       "t": "sightseeing",
+       "vi": "visiting interesting places as a tourist",
+       "e": "🗽"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "I would like to book a double room for two nights",
+       "vi": "You make a reservation.",
+       "note": "**book** = reserve. **for two nights** = how long."
+      },
+      {
+       "t": "Is breakfast included",
+       "vi": "You ask about what is in the price.",
+       "note": "**included** = part of the price."
+      },
+      {
+       "t": "The flight has been delayed by an hour",
+       "vi": "You report a delay.",
+       "note": "**has been delayed** is a passive present perfect."
+      },
+      {
+       "t": "Could you tell me how to get to the museum",
+       "vi": "You ask politely for directions.",
+       "note": "Polite question: **Could you tell me how…?** (normal word order after how)."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "historia",
+       "t": "Good morning. I have a reservation under Historia.",
+       "r": "Good morning. I have a reservation under Historia.",
+       "vi": "Historia checks in."
+      },
+      {
+       "who": "sasha",
+       "t": "Yes. A double room for three nights. May I see your passport?",
+       "r": "Yes. A double room for three nights. May I see your passport?",
+       "vi": "The receptionist confirms."
+      },
+      {
+       "who": "historia",
+       "t": "Is breakfast included?",
+       "r": "Is breakfast included?",
+       "vi": "Historia asks."
+      },
+      {
+       "who": "sasha",
+       "t": "Yes, from seven to ten.",
+       "r": "Yes, from seven to ten.",
+       "vi": "Sasha gives times."
+      },
+      {
+       "who": "historia",
+       "t": "Could you tell me how to get to the museum?",
+       "r": "Could you tell me how to get to the museum?",
+       "vi": "Historia asks politely."
+      },
+      {
+       "who": "sasha",
+       "t": "Take the bus. It leaves every ten minutes.",
+       "r": "Take the bus. It leaves every ten minutes.",
+       "vi": "Sasha explains."
+      }
+     ],
+     "grammar": {
+      "title": "Polite requests and indirect questions",
+      "body": "**Could / Would you…?** is more polite than **Can you…?**\nIndirect question: **Could you tell me where the station is?** (NOT *where is the station*).\n**Do you know what time it opens?** → normal order after the question word.\nTravel phrases: **check in / check out**, **book a table / room**, **a window seat**, **a return ticket**."
+     }
+    },
+    {
+     "id": "en16",
+     "title": "Modals: Obligation & Possibility",
+     "desc": "must, might, can’t and allowed to",
+     "words": [
+      {
+       "t": "allowed",
+       "vi": "having permission",
+       "e": "✔️"
+      },
+      {
+       "t": "forbidden",
+       "vi": "not permitted by a rule",
+       "e": "⛔"
+      },
+      {
+       "t": "necessary",
+       "vi": "needed; you must have it",
+       "e": "❗"
+      },
+      {
+       "t": "possible",
+       "vi": "able to happen",
+       "e": "🔮"
+      },
+      {
+       "t": "certain",
+       "vi": "completely sure",
+       "e": "💯"
+      },
+      {
+       "t": "rule",
+       "vi": "an official instruction about what to do",
+       "e": "📜"
+      },
+      {
+       "t": "safe",
+       "vi": "not in danger",
+       "e": "🦺"
+      },
+      {
+       "t": "risk",
+       "vi": "the chance that something bad happens",
+       "e": "⚠️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "You must wear a seat belt",
+       "vi": "You state a strong rule.",
+       "note": "**must** + base verb = strong obligation."
+      },
+      {
+       "t": "You mustn’t use your phone here",
+       "vi": "You say something is forbidden.",
+       "note": "**mustn’t** = it is forbidden. Not the same as **don’t have to**."
+      },
+      {
+       "t": "He might be at home",
+       "vi": "You say it is possible.",
+       "note": "**might / may / could** = about 50% sure."
+      },
+      {
+       "t": "She can’t be tired because she just woke up",
+       "vi": "You are sure something is not true.",
+       "note": "**can’t** = logically impossible (strong deduction)."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "You mustn’t talk during the exam.",
+       "r": "You mustn’t talk during the exam.",
+       "vi": "Levi gives a rule."
+      },
+      {
+       "who": "eren",
+       "t": "Can we use a dictionary?",
+       "r": "Can we use a dictionary?",
+       "vi": "Eren asks permission."
+      },
+      {
+       "who": "levi",
+       "t": "No, you aren’t allowed to.",
+       "r": "No, you aren’t allowed to.",
+       "vi": "Levi refuses."
+      },
+      {
+       "who": "eren",
+       "t": "Mikasa isn’t here. She might be sick.",
+       "r": "Mikasa isn’t here. She might be sick.",
+       "vi": "Eren guesses."
+      },
+      {
+       "who": "levi",
+       "t": "She can’t be sick. I saw her this morning.",
+       "r": "She can’t be sick. I saw her this morning.",
+       "vi": "Levi is sure it is wrong."
+      },
+      {
+       "who": "eren",
+       "t": "Then she must be late.",
+       "r": "Then she must be late.",
+       "vi": "Eren deduces."
+      }
+     ],
+     "grammar": {
+      "title": "Modals of obligation and deduction",
+      "body": "**Obligation**: must / have to (necessary) · mustn’t (forbidden) · don’t have to (not necessary).\n**Permission**: can / may / be allowed to.\n**Deduction** (how sure are you?): must be (95% yes) · might/may/could be (50%) · can’t be (95% no).\nUse **base verb** after all modals: *He must be tired.* (NOT *must to be*)."
+     }
+    },
+    {
+     "id": "en17",
+     "title": "Conditionals 0 & 1",
+     "desc": "If-sentences about facts and real future situations",
+     "words": [
+      {
+       "t": "if",
+       "vi": "used to say what will happen when something is true",
+       "e": "🔀"
+      },
+      {
+       "t": "unless",
+       "vi": "if not",
+       "e": "🚫"
+      },
+      {
+       "t": "whenever",
+       "vi": "every time that",
+       "e": "🔁"
+      },
+      {
+       "t": "result",
+       "vi": "what happens because of something",
+       "e": "📈"
+      },
+      {
+       "t": "condition",
+       "vi": "something that must happen first",
+       "e": "📌"
+      },
+      {
+       "t": "provided",
+       "vi": "only if",
+       "e": "🤝"
+      },
+      {
+       "t": "miss",
+       "vi": "to fail to catch or attend something",
+       "e": "🏃"
+      },
+      {
+       "t": "refund",
+       "vi": "money given back to you",
+       "e": "💸"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "If you heat ice, it melts",
+       "vi": "You state a general fact.",
+       "note": "**Zero conditional**: if + present, present."
+      },
+      {
+       "t": "If it rains tomorrow, we will stay at home",
+       "vi": "You talk about a real future possibility.",
+       "note": "**First conditional**: if + present simple, **will** + verb."
+      },
+      {
+       "t": "You will miss the bus unless you hurry",
+       "vi": "You warn someone.",
+       "note": "**unless** = if … not."
+      },
+      {
+       "t": "I will lend you money if you promise to pay it back",
+       "vi": "You set a condition.",
+       "note": "Put a comma when the **if** clause comes first."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "If you study hard, you will pass the exam.",
+       "r": "If you study hard, you will pass the exam.",
+       "vi": "Mikasa encourages."
+      },
+      {
+       "who": "eren",
+       "t": "What if I fail?",
+       "r": "What if I fail?",
+       "vi": "Eren worries."
+      },
+      {
+       "who": "mikasa",
+       "t": "If you fail, you can take it again.",
+       "r": "If you fail, you can take it again.",
+       "vi": "Mikasa reassures."
+      },
+      {
+       "who": "eren",
+       "t": "Will they give a refund unless I pass?",
+       "r": "Will they give a refund unless I pass?",
+       "vi": "Eren asks a silly question."
+      },
+      {
+       "who": "mikasa",
+       "t": "No, they will not. So study!",
+       "r": "No, they will not. So study!",
+       "vi": "Mikasa answers."
+      },
+      {
+       "who": "eren",
+       "t": "OK, I will start tonight.",
+       "r": "OK, I will start tonight.",
+       "vi": "Eren decides."
+      }
+     ],
+     "grammar": {
+      "title": "Zero and first conditional",
+      "body": "**Zero**: if + present simple, present simple → always true: *If you mix red and blue, you get purple.*\n**First**: if + present simple, **will** + base verb → real future: *If I see him, I’ll tell him.*\nNever use **will** in the **if** part: *If it rains…* (NOT *if it will rain*).\n**unless** = **if … not**: *Unless you hurry, you’ll be late.*"
+     }
+    },
+    {
+     "id": "en18",
+     "title": "The Passive Voice",
+     "desc": "When the action is more important than the doer",
+     "words": [
+      {
+       "t": "build",
+       "vi": "to make something by putting parts together",
+       "e": "🏗️"
+      },
+      {
+       "t": "invent",
+       "vi": "to make or think of something for the first time",
+       "e": "💡"
+      },
+      {
+       "t": "discover",
+       "vi": "to find something for the first time",
+       "e": "🔎"
+      },
+      {
+       "t": "produce",
+       "vi": "to make something",
+       "e": "🏭"
+      },
+      {
+       "t": "damage",
+       "vi": "to harm or break something",
+       "e": "💥"
+      },
+      {
+       "t": "repair",
+       "vi": "to fix something that is broken",
+       "e": "🔧"
+      },
+      {
+       "t": "manufacture",
+       "vi": "to make things in a factory",
+       "e": "⚙️"
+      },
+      {
+       "t": "construct",
+       "vi": "to build something large",
+       "e": "🧱"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The bridge was built in 1990",
+       "vi": "You describe a past action without saying who did it.",
+       "note": "**was / were + past participle** (past passive)."
+      },
+      {
+       "t": "English is spoken all over the world",
+       "vi": "You state a general fact.",
+       "note": "**am/is/are + past participle** (present passive)."
+      },
+      {
+       "t": "The report will be finished tomorrow",
+       "vi": "You talk about the future with a passive.",
+       "note": "**will be + past participle**."
+      },
+      {
+       "t": "The telephone was invented by Alexander Bell",
+       "vi": "You add the doer with by.",
+       "note": "Use **by** + doer only if it is important."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "When was this machine invented?",
+       "r": "When was this machine invented?",
+       "vi": "Hange asks about history."
+      },
+      {
+       "who": "armin",
+       "t": "It was invented in 1990 and is made in Japan.",
+       "r": "It was invented in 1990 and is made in Japan.",
+       "vi": "Armin answers."
+      },
+      {
+       "who": "hange",
+       "t": "Has it been repaired?",
+       "r": "Has it been repaired?",
+       "vi": "Hange asks about repair."
+      },
+      {
+       "who": "armin",
+       "t": "Yes, it was fixed yesterday.",
+       "r": "Yes, it was fixed yesterday.",
+       "vi": "Armin confirms."
+      },
+      {
+       "who": "hange",
+       "t": "Will it be sold next year?",
+       "r": "Will it be sold next year?",
+       "vi": "Hange asks about the future."
+      },
+      {
+       "who": "armin",
+       "t": "I think it will be exported to Europe.",
+       "r": "I think it will be exported to Europe.",
+       "vi": "Armin predicts."
+      }
+     ],
+     "grammar": {
+      "title": "Passive: be + past participle",
+      "body": "Form: **be** (in the right tense) + **past participle**: *is made, was built, will be sent, has been done*.\nUse it when the **doer is unknown, obvious or unimportant**: *My car was stolen.*\nAdd the doer with **by**: *The novel was written by Murakami.*\nActive → passive: *They build cars here.* → *Cars **are built** here.*"
+     }
+    },
+    {
+     "id": "en19",
+     "title": "Relative Clauses",
+     "desc": "Adding information with who, which, that, where",
+     "words": [
+      {
+       "t": "person",
+       "vi": "a human being",
+       "e": "🧑"
+      },
+      {
+       "t": "someone",
+       "vi": "a person; you do not say who",
+       "e": "👤"
+      },
+      {
+       "t": "place",
+       "vi": "a particular area or building",
+       "e": "📍"
+      },
+      {
+       "t": "thing",
+       "vi": "an object; something not named",
+       "e": "📦"
+      },
+      {
+       "t": "whose",
+       "vi": "belonging to which person",
+       "e": "🔗"
+      },
+      {
+       "t": "neighbourhood",
+       "vi": "a small area of a town",
+       "e": "🏘️"
+      },
+      {
+       "t": "reason",
+       "vi": "why something happens",
+       "e": "❓"
+      },
+      {
+       "t": "describe",
+       "vi": "to say what someone or something is like",
+       "e": "🗣️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The woman who lives next door is a doctor",
+       "vi": "You identify a person.",
+       "note": "**who** → people."
+      },
+      {
+       "t": "This is the book that I told you about",
+       "vi": "You identify a thing.",
+       "note": "**that / which** → things."
+      },
+      {
+       "t": "That is the café where we first met",
+       "vi": "You identify a place.",
+       "note": "**where** → places."
+      },
+      {
+       "t": "I have a friend whose father is a pilot",
+       "vi": "You show possession.",
+       "note": "**whose** = of who."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "sasha",
+       "t": "Who is the man who is standing there?",
+       "r": "Who is the man who is standing there?",
+       "vi": "Sasha asks about a man."
+      },
+      {
+       "who": "connie",
+       "t": "He is the teacher whose class I joined.",
+       "r": "He is the teacher whose class I joined.",
+       "vi": "Connie identifies him."
+      },
+      {
+       "who": "sasha",
+       "t": "Is that the school where you study?",
+       "r": "Is that the school where you study?",
+       "vi": "Sasha asks about a place."
+      },
+      {
+       "who": "connie",
+       "t": "Yes, it is the one that is opposite the park.",
+       "r": "Yes, it is the one that is opposite the park.",
+       "vi": "Connie confirms."
+      },
+      {
+       "who": "sasha",
+       "t": "I love the sandwiches which they sell.",
+       "r": "I love the sandwiches which they sell.",
+       "vi": "Sasha comments."
+      },
+      {
+       "who": "connie",
+       "t": "Let us go there for lunch.",
+       "r": "Let us go there for lunch.",
+       "vi": "Connie suggests."
+      }
+     ],
+     "grammar": {
+      "title": "Defining relative clauses",
+      "body": "**who** (people) · **which** (things) · **that** (people or things) · **where** (places) · **whose** (possession).\nDefining clauses tell us **which** person/thing: *The man **who called** is my uncle.*\nYou can leave out **who/which/that** when it is the **object**: *The film (that) I saw was long.*\nNo commas in defining clauses; use commas in **non-defining** clauses (extra info): *My brother, who lives in Paris, is a chef.*"
+     }
+    },
+    {
+     "id": "en20",
+     "title": "Reported Speech",
+     "desc": "Telling someone what another person said",
+     "words": [
+      {
+       "t": "say",
+       "vi": "to speak words",
+       "e": "💬"
+      },
+      {
+       "t": "tell",
+       "vi": "to give information to someone",
+       "e": "📢"
+      },
+      {
+       "t": "ask",
+       "vi": "to put a question to someone",
+       "e": "❓"
+      },
+      {
+       "t": "explain",
+       "vi": "to make something clear",
+       "e": "🧩"
+      },
+      {
+       "t": "suggest",
+       "vi": "to offer an idea",
+       "e": "💡"
+      },
+      {
+       "t": "admit",
+       "vi": "to say that something is true, often unwillingly",
+       "e": "🙇"
+      },
+      {
+       "t": "deny",
+       "vi": "to say that something is not true",
+       "e": "🙅"
+      },
+      {
+       "t": "warn",
+       "vi": "to tell someone about a danger",
+       "e": "⚠️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "She said that she was tired",
+       "vi": "You report a statement.",
+       "note": "Reporting verbs usually move the tense back: **am → was**."
+      },
+      {
+       "t": "He told me he would call later",
+       "vi": "You report a promise.",
+       "note": "**tell** + person; **say** has no person: *He said he would…*"
+      },
+      {
+       "t": "She asked me if I liked coffee",
+       "vi": "You report a yes/no question.",
+       "note": "**ask + if / whether**; the order becomes normal: *I liked*."
+      },
+      {
+       "t": "They suggested going to the beach",
+       "vi": "You report a suggestion.",
+       "note": "**suggest** + verb-ing."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "What did the manager say?",
+       "r": "What did the manager say?",
+       "vi": "Erwin asks for news."
+      },
+      {
+       "who": "levi",
+       "t": "He said that the meeting was cancelled.",
+       "r": "He said that the meeting was cancelled.",
+       "vi": "Levi reports."
+      },
+      {
+       "who": "erwin",
+       "t": "Did he tell you why?",
+       "r": "Did he tell you why?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "levi",
+       "t": "He explained that he was ill.",
+       "r": "He explained that he was ill.",
+       "vi": "Levi continues."
+      },
+      {
+       "who": "erwin",
+       "t": "And what did he ask you?",
+       "r": "And what did he ask you?",
+       "vi": "Erwin asks again."
+      },
+      {
+       "who": "levi",
+       "t": "He asked me if I could replace him.",
+       "r": "He asked me if I could replace him.",
+       "vi": "Levi reports a question."
+      }
+     ],
+     "grammar": {
+      "title": "Reported speech: tense backshift",
+      "body": "Direct → reported: **present → past** (*“I am tired”* → *She said she **was** tired*).\n**will → would**, **can → could**, **have done → had done**, **today → that day**, **here → there**.\nQuestions: *“Do you like it?”* → *He asked **if I liked** it.* (no question word order).\n**say** (no person) / **tell** (person): *He said he’d come.* / *He told me he’d come.*"
+     }
+    }
+   ]
+  },
+  {
+   "wall": "sina",
+   "title": "Upper-intermediate · B2 (IELTS 6.0–6.5)",
+   "units": [
+    {
+     "id": "en21",
+     "title": "Education & Learning",
+     "desc": "IELTS topic: school, university and skills",
+     "words": [
+      {
+       "t": "curriculum",
+       "vi": "the subjects taught at a school",
+       "e": "📚"
+      },
+      {
+       "t": "tuition",
+       "vi": "money paid for teaching",
+       "e": "💰"
+      },
+      {
+       "t": "scholarship",
+       "vi": "money given to a student to pay for study",
+       "e": "🎓"
+      },
+      {
+       "t": "lecture",
+       "vi": "a talk given to students",
+       "e": "🧑‍🏫"
+      },
+      {
+       "t": "assignment",
+       "vi": "a piece of work given to a student",
+       "e": "📝"
+      },
+      {
+       "t": "literacy",
+       "vi": "the ability to read and write",
+       "e": "🔤"
+      },
+      {
+       "t": "qualification",
+       "vi": "a certificate that shows you have studied",
+       "e": "📜"
+      },
+      {
+       "t": "compulsory",
+       "vi": "required by law or rule",
+       "e": "❗"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Education should be compulsory until the age of sixteen",
+       "vi": "You give an opinion about education.",
+       "note": "**should be** + adjective. A common IELTS opinion pattern."
+      },
+      {
+       "t": "Many students rely on scholarships to pay their tuition",
+       "vi": "You describe a situation.",
+       "note": "**rely on** + noun = depend on."
+      },
+      {
+       "t": "Online learning allows people to study at their own pace",
+       "vi": "You state an advantage.",
+       "note": "**allow someone to** + verb."
+      },
+      {
+       "t": "The government ought to invest more in teacher training",
+       "vi": "You make a recommendation.",
+       "note": "**ought to** = should (more formal)."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "Do you think university education should be free?",
+       "r": "Do you think university education should be free?",
+       "vi": "Hange opens an IELTS Part 3 question."
+      },
+      {
+       "who": "armin",
+       "t": "In my opinion, it should, because many talented students cannot afford it.",
+       "r": "In my opinion, it should, because many talented students cannot afford it.",
+       "vi": "Armin gives opinion and reason."
+      },
+      {
+       "who": "hange",
+       "t": "Some people argue that it is unfair to taxpayers.",
+       "r": "Some people argue that it is unfair to taxpayers.",
+       "vi": "Hange gives the opposing view."
+      },
+      {
+       "who": "armin",
+       "t": "That is true to some extent, but society benefits from educated citizens.",
+       "r": "That is true to some extent, but society benefits from educated citizens.",
+       "vi": "Armin concedes and replies."
+      },
+      {
+       "who": "hange",
+       "t": "What about online courses?",
+       "r": "What about online courses?",
+       "vi": "Hange changes topic."
+      },
+      {
+       "who": "armin",
+       "t": "They are flexible, although students need self-discipline.",
+       "r": "They are flexible, although students need self-discipline.",
+       "vi": "Armin gives balanced view."
+      }
+     ],
+     "grammar": {
+      "title": "Giving and supporting opinions",
+      "body": "Opinion: **In my opinion / I believe / From my perspective…**\nReason: **because / since / as / this is due to…**\nConcession: **That is true to some extent, but…** · **Admittedly, … however…**\nSupport with an example: **For instance, … / A good example is…**"
+     }
+    },
+    {
+     "id": "en22",
+     "title": "Environment",
+     "desc": "IELTS topic: climate, pollution and conservation",
+     "words": [
+      {
+       "t": "pollution",
+       "vi": "harmful substances in air, water or soil",
+       "e": "🏭"
+      },
+      {
+       "t": "renewable",
+       "vi": "able to be used again and again without running out",
+       "e": "♻️"
+      },
+      {
+       "t": "emissions",
+       "vi": "gases sent into the air",
+       "e": "🌫️"
+      },
+      {
+       "t": "endangered",
+       "vi": "at risk of dying out",
+       "e": "🐼"
+      },
+      {
+       "t": "deforestation",
+       "vi": "the cutting down of forests",
+       "e": "🪓"
+      },
+      {
+       "t": "sustainable",
+       "vi": "able to continue without harming the environment",
+       "e": "🌱"
+      },
+      {
+       "t": "landfill",
+       "vi": "a place where rubbish is buried",
+       "e": "🗑️"
+      },
+      {
+       "t": "global warming",
+       "vi": "the rise of Earth’s temperature",
+       "e": "🌡️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Carbon emissions must be reduced as soon as possible",
+       "vi": "You call for action.",
+       "note": "Passive with **must be + past participle**."
+      },
+      {
+       "t": "Governments should encourage the use of renewable energy",
+       "vi": "You recommend a policy.",
+       "note": "**encourage** + noun or **encourage someone to** + verb."
+      },
+      {
+       "t": "Deforestation has led to the loss of habitat for many species",
+       "vi": "You explain a cause and effect.",
+       "note": "**lead to** + noun = cause."
+      },
+      {
+       "t": "Recycling plays a vital role in reducing waste",
+       "vi": "You describe importance.",
+       "note": "**play a role in** + verb-ing."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "Which environmental problem worries you most?",
+       "r": "Which environmental problem worries you most?",
+       "vi": "Mikasa asks."
+      },
+      {
+       "who": "eren",
+       "t": "I think global warming is the most serious one.",
+       "r": "I think global warming is the most serious one.",
+       "vi": "Eren answers."
+      },
+      {
+       "who": "mikasa",
+       "t": "What can individuals do about it?",
+       "r": "What can individuals do about it?",
+       "vi": "Mikasa asks."
+      },
+      {
+       "who": "eren",
+       "t": "They can use public transport and avoid single-use plastic.",
+       "r": "They can use public transport and avoid single-use plastic.",
+       "vi": "Eren gives ideas."
+      },
+      {
+       "who": "mikasa",
+       "t": "Is that enough?",
+       "r": "Is that enough?",
+       "vi": "Mikasa doubts."
+      },
+      {
+       "who": "eren",
+       "t": "Not on its own. Governments must take stronger action.",
+       "r": "Not on its own. Governments must take stronger action.",
+       "vi": "Eren concludes."
+      }
+     ],
+     "grammar": {
+      "title": "Cause, effect and solution language",
+      "body": "Cause → effect: **lead to, result in, give rise to, contribute to**.\nEffect ← cause: **result from, be caused by, be due to, stem from**.\nSolutions: **tackle / address / combat a problem**, **take measures to…**, **raise awareness of…**\nExample: *Overuse of cars **contributes to** air pollution.* / *Air pollution **results from** traffic.*"
+     }
+    },
+    {
+     "id": "en23",
+     "title": "Conditionals 2 & 3",
+     "desc": "Unreal situations and regrets",
+     "words": [
+      {
+       "t": "imagine",
+       "vi": "to form a picture in your mind",
+       "e": "💭"
+      },
+      {
+       "t": "regret",
+       "vi": "to feel sorry about something in the past",
+       "e": "😞"
+      },
+      {
+       "t": "wish",
+       "vi": "to want something that is not true now",
+       "e": "🌠"
+      },
+      {
+       "t": "otherwise",
+       "vi": "if not; or else",
+       "e": "↩️"
+      },
+      {
+       "t": "hypothetical",
+       "vi": "imagined; not real",
+       "e": "🧪"
+      },
+      {
+       "t": "opportunity",
+       "vi": "a chance to do something",
+       "e": "🚪"
+      },
+      {
+       "t": "consequence",
+       "vi": "a result of an action",
+       "e": "🔗"
+      },
+      {
+       "t": "mistake",
+       "vi": "something that is wrong",
+       "e": "❌"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "If I had more time, I would learn another language",
+       "vi": "You imagine a present situation.",
+       "note": "**Second conditional**: if + past simple, **would** + verb."
+      },
+      {
+       "t": "If I were you, I would accept the offer",
+       "vi": "You give advice.",
+       "note": "Use **were** for all persons after **if** in formal English."
+      },
+      {
+       "t": "If she had studied harder, she would have passed",
+       "vi": "You talk about an unreal past.",
+       "note": "**Third conditional**: if + past perfect, **would have** + past participle."
+      },
+      {
+       "t": "I wish I could speak French fluently",
+       "vi": "You express a wish about now.",
+       "note": "**wish** + past simple = you want something different now."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "jean",
+       "t": "If you won the lottery, what would you do?",
+       "r": "If you won the lottery, what would you do?",
+       "vi": "Jean asks a hypothetical."
+      },
+      {
+       "who": "connie",
+       "t": "I would travel around the world.",
+       "r": "I would travel around the world.",
+       "vi": "Connie answers."
+      },
+      {
+       "who": "jean",
+       "t": "Do you have any regrets?",
+       "r": "Do you have any regrets?",
+       "vi": "Jean asks."
+      },
+      {
+       "who": "connie",
+       "t": "I wish I had studied music.",
+       "r": "I wish I had studied music.",
+       "vi": "Connie regrets."
+      },
+      {
+       "who": "jean",
+       "t": "If you had started earlier, you would be good now.",
+       "r": "If you had started earlier, you would be good now.",
+       "vi": "Jean mixes conditionals."
+      },
+      {
+       "who": "connie",
+       "t": "You are right. It is never too late.",
+       "r": "You are right. It is never too late.",
+       "vi": "Connie agrees."
+      }
+     ],
+     "grammar": {
+      "title": "Second and third conditionals, wish",
+      "body": "**Second** (unreal present/future): if + **past simple**, **would** + base. *If I lived in Paris, I’d speak French.*\n**Third** (unreal past): if + **past perfect**, **would have** + p.p. *If I had left earlier, I wouldn’t have missed it.*\n**Mixed**: *If I had studied medicine, I would be a doctor now.*\n**wish** + past simple (now) · **wish** + past perfect (past regret) · **wish** + would (annoying habit)."
+     }
+    },
+    {
+     "id": "en24",
+     "title": "Technology & Society",
+     "desc": "IELTS topic: technology, media and communication",
+     "words": [
+      {
+       "t": "device",
+       "vi": "a machine made for a particular purpose",
+       "e": "📱"
+      },
+      {
+       "t": "addiction",
+       "vi": "being unable to stop doing something harmful",
+       "e": "🔗"
+      },
+      {
+       "t": "privacy",
+       "vi": "the right to keep personal things secret",
+       "e": "🔒"
+      },
+      {
+       "t": "artificial intelligence",
+       "vi": "computer systems that can do tasks needing human thought",
+       "e": "🤖"
+      },
+      {
+       "t": "automation",
+       "vi": "using machines instead of people",
+       "e": "🦾"
+      },
+      {
+       "t": "platform",
+       "vi": "a website or app where people share content",
+       "e": "🖥️"
+      },
+      {
+       "t": "misinformation",
+       "vi": "false information shared by mistake",
+       "e": "📰"
+      },
+      {
+       "t": "breakthrough",
+       "vi": "an important discovery or step forward",
+       "e": "🚀"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Social media has transformed the way we communicate",
+       "vi": "You describe change.",
+       "note": "**has transformed** = present perfect with a present result."
+      },
+      {
+       "t": "On the one hand, technology saves time; on the other hand, it reduces face-to-face contact",
+       "vi": "You compare two sides.",
+       "note": "**On the one hand… on the other hand…** = balanced argument."
+      },
+      {
+       "t": "Many jobs are likely to be replaced by automation",
+       "vi": "You predict.",
+       "note": "**be likely to** + verb = probable."
+      },
+      {
+       "t": "People are becoming increasingly dependent on their smartphones",
+       "vi": "You describe a trend.",
+       "note": "**increasingly** + adjective shows growth."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "armin",
+       "t": "Do you think technology makes our lives better?",
+       "r": "Do you think technology makes our lives better?",
+       "vi": "Armin opens the topic."
+      },
+      {
+       "who": "hange",
+       "t": "Overall, yes, but it brings problems too.",
+       "r": "Overall, yes, but it brings problems too.",
+       "vi": "Hange gives a balanced answer."
+      },
+      {
+       "who": "armin",
+       "t": "Such as?",
+       "r": "Such as?",
+       "vi": "Armin asks for detail."
+      },
+      {
+       "who": "hange",
+       "t": "For example, addiction and a loss of privacy.",
+       "r": "For example, addiction and a loss of privacy.",
+       "vi": "Hange lists examples."
+      },
+      {
+       "who": "armin",
+       "t": "How can we solve them?",
+       "r": "How can we solve them?",
+       "vi": "Armin asks for solutions."
+      },
+      {
+       "who": "hange",
+       "t": "Schools should teach digital literacy from an early age.",
+       "r": "Schools should teach digital literacy from an early age.",
+       "vi": "Hange proposes."
+      }
+     ],
+     "grammar": {
+      "title": "Comparing and contrasting",
+      "body": "Contrast: **whereas / while / although / however / in contrast / on the other hand**.\nSimilarity: **similarly / likewise / both … and… / just as…**\n**Although** + clause, clause: *Although it is useful, it is expensive.*\n**Despite / In spite of** + noun or -ing: *Despite the cost, many people buy it.*"
+     }
+    },
+    {
+     "id": "en25",
+     "title": "Cohesion for Writing",
+     "desc": "Linking words for IELTS Writing Task 2",
+     "words": [
+      {
+       "t": "firstly",
+       "vi": "used to introduce the first point",
+       "e": "1️⃣"
+      },
+      {
+       "t": "moreover",
+       "vi": "in addition (formal)",
+       "e": "➕"
+      },
+      {
+       "t": "nevertheless",
+       "vi": "in spite of that",
+       "e": "↔️"
+      },
+      {
+       "t": "consequently",
+       "vi": "as a result",
+       "e": "➡️"
+      },
+      {
+       "t": "in conclusion",
+       "vi": "used to start the final paragraph",
+       "e": "🏁"
+      },
+      {
+       "t": "for instance",
+       "vi": "used to give an example",
+       "e": "📌"
+      },
+      {
+       "t": "thus",
+       "vi": "therefore (formal)",
+       "e": "∴"
+      },
+      {
+       "t": "whereas",
+       "vi": "compared with the fact that",
+       "e": "⚖️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Firstly, public transport reduces traffic congestion",
+       "vi": "You start the first main point.",
+       "note": "Sequence words: **Firstly, Secondly, Finally**."
+      },
+      {
+       "t": "Moreover, it is cheaper than owning a car",
+       "vi": "You add another point.",
+       "note": "**Moreover / Furthermore / In addition** add information."
+      },
+      {
+       "t": "Nevertheless, some people still prefer private cars",
+       "vi": "You show a contrast.",
+       "note": "**Nevertheless / However** show contrast. A comma follows."
+      },
+      {
+       "t": "In conclusion, the benefits outweigh the drawbacks",
+       "vi": "You conclude.",
+       "note": "**outweigh** = be greater than."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "How do you organise a Task 2 essay?",
+       "r": "How do you organise a Task 2 essay?",
+       "vi": "Erwin asks about essay structure."
+      },
+      {
+       "who": "armin",
+       "t": "Introduction, two body paragraphs and a conclusion.",
+       "r": "Introduction, two body paragraphs and a conclusion.",
+       "vi": "Armin answers."
+      },
+      {
+       "who": "erwin",
+       "t": "How do you link your ideas?",
+       "r": "How do you link your ideas?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "armin",
+       "t": "I use words like firstly, moreover and however.",
+       "r": "I use words like firstly, moreover and however.",
+       "vi": "Armin lists."
+      },
+      {
+       "who": "erwin",
+       "t": "Do you repeat them too often?",
+       "r": "Do you repeat them too often?",
+       "vi": "Erwin warns."
+      },
+      {
+       "who": "armin",
+       "t": "No, I vary them to keep a natural style.",
+       "r": "No, I vary them to keep a natural style.",
+       "vi": "Armin responds."
+      }
+     ],
+     "grammar": {
+      "title": "Linking words by function",
+      "body": "**Add**: and, also, moreover, furthermore, in addition.\n**Contrast**: but, however, nevertheless, although, whereas, on the other hand.\n**Cause / result**: because, since, as, therefore, consequently, as a result, thus.\n**Example / conclusion**: for instance, such as, in conclusion, to sum up."
+     }
+    },
+    {
+     "id": "en26",
+     "title": "Describing Graphs",
+     "desc": "IELTS Writing Task 1: trends and numbers",
+     "words": [
+      {
+       "t": "increase",
+       "vi": "to become greater in number or size",
+       "e": "📈"
+      },
+      {
+       "t": "decline",
+       "vi": "to become smaller or fewer",
+       "e": "📉"
+      },
+      {
+       "t": "fluctuate",
+       "vi": "to go up and down",
+       "e": "〰️"
+      },
+      {
+       "t": "remain stable",
+       "vi": "to stay at about the same level",
+       "e": "➖"
+      },
+      {
+       "t": "peak",
+       "vi": "to reach the highest point",
+       "e": "⛰️"
+      },
+      {
+       "t": "proportion",
+       "vi": "a part of the whole",
+       "e": "🥧"
+      },
+      {
+       "t": "sharply",
+       "vi": "very quickly and by a large amount",
+       "e": "⚡"
+      },
+      {
+       "t": "gradually",
+       "vi": "slowly and steadily",
+       "e": "🐌"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The number of visitors increased sharply from 2010 to 2015",
+       "vi": "You describe a fast rise.",
+       "note": "Verb + adverb: **increased sharply**. **from … to …** gives the period."
+      },
+      {
+       "t": "Sales peaked at 500 units in July",
+       "vi": "You describe the highest point.",
+       "note": "**peaked at** + figure."
+      },
+      {
+       "t": "The figure remained stable at around 20 percent",
+       "vi": "You describe no change.",
+       "note": "**around** = approximately."
+      },
+      {
+       "t": "There was a gradual decline in unemployment",
+       "vi": "You use a noun form.",
+       "note": "Verb or noun form: **decline** (v.) = **a decline** (n.)."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "Describe the graph in one sentence.",
+       "r": "Describe the graph in one sentence.",
+       "vi": "Levi sets a task."
+      },
+      {
+       "who": "mikasa",
+       "t": "The graph shows how sales changed between 2010 and 2020.",
+       "r": "The graph shows how sales changed between 2010 and 2020.",
+       "vi": "Mikasa introduces."
+      },
+      {
+       "who": "levi",
+       "t": "What is the main trend?",
+       "r": "What is the main trend?",
+       "vi": "Levi asks."
+      },
+      {
+       "who": "mikasa",
+       "t": "Overall, sales rose steadily despite a fall in 2015.",
+       "r": "Overall, sales rose steadily despite a fall in 2015.",
+       "vi": "Mikasa gives overview."
+      },
+      {
+       "who": "levi",
+       "t": "Give one detail.",
+       "r": "Give one detail.",
+       "vi": "Levi asks."
+      },
+      {
+       "who": "mikasa",
+       "t": "Sales peaked at 800 units in 2019.",
+       "r": "Sales peaked at 800 units in 2019.",
+       "vi": "Mikasa gives detail."
+      }
+     ],
+     "grammar": {
+      "title": "Trend language for Task 1",
+      "body": "Up: **rise, increase, grow, climb, surge**. Down: **fall, decrease, decline, drop, plunge**.\nStable: **remain stable / unchanged, stay at, level off**. Up and down: **fluctuate**.\nSpeed: **sharply, dramatically, significantly** (fast) · **gradually, steadily, slightly** (slow).\nStructure: **Introduction** (paraphrase) → **Overview** (main trends) → **Details** (2 paragraphs with numbers)."
+     }
+    },
+    {
+     "id": "en27",
+     "title": "Health & Lifestyle",
+     "desc": "IELTS topic: health, diet and exercise",
+     "words": [
+      {
+       "t": "obesity",
+       "vi": "the condition of being very overweight",
+       "e": "⚖️"
+      },
+      {
+       "t": "nutrition",
+       "vi": "the food that your body needs to be healthy",
+       "e": "🥦"
+      },
+      {
+       "t": "sedentary",
+       "vi": "sitting down a lot; not active",
+       "e": "🪑"
+      },
+      {
+       "t": "stress",
+       "vi": "a feeling of worry that makes you tense",
+       "e": "😖"
+      },
+      {
+       "t": "well-being",
+       "vi": "the state of being comfortable, healthy and happy",
+       "e": "🧘"
+      },
+      {
+       "t": "preventive",
+       "vi": "intended to stop something bad from happening",
+       "e": "🛡️"
+      },
+      {
+       "t": "diet",
+       "vi": "the food a person usually eats",
+       "e": "🍽️"
+      },
+      {
+       "t": "chronic",
+       "vi": "lasting a long time (of an illness)",
+       "e": "🩺"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "A sedentary lifestyle can lead to serious health problems",
+       "vi": "You explain a risk.",
+       "note": "**can lead to** = a possible result."
+      },
+      {
+       "t": "Governments should promote healthy eating in schools",
+       "vi": "You propose a solution.",
+       "note": "**promote** = encourage; formal word."
+      },
+      {
+       "t": "It is widely believed that regular exercise reduces stress",
+       "vi": "You use a formal opinion.",
+       "note": "**It is widely believed that…** = formal way to say many people think."
+      },
+      {
+       "t": "Prevention is better than cure",
+       "vi": "You use a famous saying.",
+       "note": "A common idiom in health topics."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "Why is obesity increasing in many countries?",
+       "r": "Why is obesity increasing in many countries?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "levi",
+       "t": "Because people eat more processed food and move less.",
+       "r": "Because people eat more processed food and move less.",
+       "vi": "Levi answers."
+      },
+      {
+       "who": "hange",
+       "t": "What could be done about it?",
+       "r": "What could be done about it?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "levi",
+       "t": "Schools should teach nutrition and encourage sport.",
+       "r": "Schools should teach nutrition and encourage sport.",
+       "vi": "Levi suggests."
+      },
+      {
+       "who": "hange",
+       "t": "Is that the government’s responsibility?",
+       "r": "Is that the government’s responsibility?",
+       "vi": "Hange challenges."
+      },
+      {
+       "who": "levi",
+       "t": "Partly, but individuals must also take responsibility.",
+       "r": "Partly, but individuals must also take responsibility.",
+       "vi": "Levi gives balance."
+      }
+     ],
+     "grammar": {
+      "title": "Formal expressions of belief and responsibility",
+      "body": "**It is widely / commonly / generally believed that…**\n**There is a growing concern that…** · **It is argued that…**\n**Individuals / Governments / Schools should / ought to / are responsible for…**\nSoft claims: **tend to**, **can**, **may**, **is likely to** instead of absolute words like *always*."
+     }
+    },
+    {
+     "id": "en28",
+     "title": "Work & Globalisation",
+     "desc": "IELTS topic: careers, economy and culture",
+     "words": [
+      {
+       "t": "employment",
+       "vi": "the state of having paid work",
+       "e": "💼"
+      },
+      {
+       "t": "workforce",
+       "vi": "all the people who work in a country or company",
+       "e": "👥"
+      },
+      {
+       "t": "multinational",
+       "vi": "operating in many countries",
+       "e": "🌐"
+      },
+      {
+       "t": "outsource",
+       "vi": "to give work to another company",
+       "e": "📤"
+      },
+      {
+       "t": "commute",
+       "vi": "to travel regularly to work",
+       "e": "🚆"
+      },
+      {
+       "t": "flexible",
+       "vi": "able to change easily",
+       "e": "🔄"
+      },
+      {
+       "t": "productivity",
+       "vi": "how much work is done in a time",
+       "e": "📊"
+      },
+      {
+       "t": "cultural identity",
+       "vi": "the feeling of belonging to a culture",
+       "e": "🏛️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Remote work has improved the work-life balance of many employees",
+       "vi": "You report a benefit.",
+       "note": "**work-life balance** is a key IELTS phrase."
+      },
+      {
+       "t": "Globalisation has brought both opportunities and challenges",
+       "vi": "You make a balanced statement.",
+       "note": "**both … and …** joins two ideas."
+      },
+      {
+       "t": "Some argue that traditional cultures are disappearing",
+       "vi": "You introduce one view.",
+       "note": "**Some argue that…** presents a view without owning it."
+      },
+      {
+       "t": "This trend is expected to continue in the coming decades",
+       "vi": "You predict.",
+       "note": "**is expected to** + verb."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "How has globalisation affected local cultures?",
+       "r": "How has globalisation affected local cultures?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "historia",
+       "t": "It has spread ideas, but some traditions are fading.",
+       "r": "It has spread ideas, but some traditions are fading.",
+       "vi": "Historia answers."
+      },
+      {
+       "who": "erwin",
+       "t": "And the job market?",
+       "r": "And the job market?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "historia",
+       "t": "Multinational firms create jobs, yet many tasks are outsourced.",
+       "r": "Multinational firms create jobs, yet many tasks are outsourced.",
+       "vi": "Historia answers."
+      },
+      {
+       "who": "erwin",
+       "t": "Would you prefer to work remotely?",
+       "r": "Would you prefer to work remotely?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "historia",
+       "t": "Yes, it saves commuting time and is more flexible.",
+       "r": "Yes, it saves commuting time and is more flexible.",
+       "vi": "Historia answers."
+      }
+     ],
+     "grammar": {
+      "title": "Balanced arguments and academic hedging",
+      "body": "Balance: **both … and…**, **not only … but also…**, **while / whereas**.\nHedging: **tend to, appear to, may, might, it seems that, to some extent**.\nPresenting views: **Some people argue that… Others believe that…**\nConclusion: **Taking everything into account, … / On balance, …**"
+     }
+    }
+   ]
+  },
+  {
+   "wall": "outside",
+   "title": "Advanced · C1 (IELTS 7.0+)",
+   "units": [
+    {
+     "id": "en29",
+     "title": "Inversion & Emphasis",
+     "desc": "Advanced grammar for a high band",
+     "words": [
+      {
+       "t": "seldom",
+       "vi": "not often; rarely",
+       "e": "🌫️"
+      },
+      {
+       "t": "scarcely",
+       "vi": "almost not; hardly",
+       "e": "🤏"
+      },
+      {
+       "t": "whatsoever",
+       "vi": "at all (used for emphasis)",
+       "e": "🚫"
+      },
+      {
+       "t": "notion",
+       "vi": "an idea or belief",
+       "e": "💭"
+      },
+      {
+       "t": "merely",
+       "vi": "only; nothing more than",
+       "e": "🔹"
+      },
+      {
+       "t": "indeed",
+       "vi": "used to add emphasis",
+       "e": "✔️"
+      },
+      {
+       "t": "crucial",
+       "vi": "extremely important",
+       "e": "🔑"
+      },
+      {
+       "t": "paramount",
+       "vi": "more important than anything else",
+       "e": "👑"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Never have I seen such a beautiful city",
+       "vi": "You use negative inversion for emphasis.",
+       "note": "**Never + auxiliary + subject**: *Never have I…*"
+      },
+      {
+       "t": "Not only did she pass, but she also got the top score",
+       "vi": "You emphasise two achievements.",
+       "note": "**Not only + did + subject + verb … but also…**"
+      },
+      {
+       "t": "Rarely do people question this assumption",
+       "vi": "You say people seldom do something.",
+       "note": "**Rarely / Seldom / Hardly** at the start cause inversion."
+      },
+      {
+       "t": "What matters most is the quality of education",
+       "vi": "You use a cleft sentence.",
+       "note": "**What + clause + is …** moves focus to the key idea."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "Hardly had I arrived when the meeting began.",
+       "r": "Hardly had I arrived when the meeting began.",
+       "vi": "Levi uses inversion."
+      },
+      {
+       "who": "erwin",
+       "t": "Not only were you late, but you also forgot the report.",
+       "r": "Not only were you late, but you also forgot the report.",
+       "vi": "Erwin responds with emphasis."
+      },
+      {
+       "who": "levi",
+       "t": "Seldom do I make such mistakes.",
+       "r": "Seldom do I make such mistakes.",
+       "vi": "Levi defends himself."
+      },
+      {
+       "who": "erwin",
+       "t": "What worries me is your attitude.",
+       "r": "What worries me is your attitude.",
+       "vi": "Erwin uses a cleft sentence."
+      },
+      {
+       "who": "levi",
+       "t": "Under no circumstances will it happen again.",
+       "r": "Under no circumstances will it happen again.",
+       "vi": "Levi promises."
+      },
+      {
+       "who": "erwin",
+       "t": "Good. Let us move on.",
+       "r": "Good. Let us move on.",
+       "vi": "Erwin closes."
+      }
+     ],
+     "grammar": {
+      "title": "Inversion and cleft sentences",
+      "body": "After **negative adverbials** at the start, invert auxiliary + subject: **Never / Rarely / Seldom / Hardly … when / No sooner … than / Not only / Under no circumstances / Only when**.\n*Never have I seen…* · *Only then did I realise…* · *No sooner had he left than it rained.*\nCleft: **It is … that / What … is …**: *It was the cost that surprised me.*\nUse inversion **sparingly** in writing: one or two well-placed sentences earn credit."
+     }
+    },
+    {
+     "id": "en30",
+     "title": "Collocations & Idioms",
+     "desc": "Natural word partnerships for a higher score",
+     "words": [
+      {
+       "t": "heavy traffic",
+       "vi": "a large number of vehicles on the road",
+       "e": "🚗"
+      },
+      {
+       "t": "make progress",
+       "vi": "to improve or advance",
+       "e": "📈"
+      },
+      {
+       "t": "take into account",
+       "vi": "to consider when deciding",
+       "e": "🧠"
+      },
+      {
+       "t": "raise awareness",
+       "vi": "to make people notice an issue",
+       "e": "📣"
+      },
+      {
+       "t": "break the ice",
+       "vi": "to start a conversation in an awkward situation",
+       "e": "🧊"
+      },
+      {
+       "t": "a blessing in disguise",
+       "vi": "something that seems bad but turns out good",
+       "e": "🎁"
+      },
+      {
+       "t": "under pressure",
+       "vi": "in a stressful situation",
+       "e": "😰"
+      },
+      {
+       "t": "on the same page",
+       "vi": "in agreement",
+       "e": "📖"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The company has made significant progress this year",
+       "vi": "You use a natural collocation.",
+       "note": "**make progress** (NOT *do progress*)."
+      },
+      {
+       "t": "We must take the cost into account",
+       "vi": "You mention a factor.",
+       "note": "**take … into account** = consider."
+      },
+      {
+       "t": "Losing that job was a blessing in disguise",
+       "vi": "You use an idiom.",
+       "note": "Idioms add colour, mainly in Speaking."
+      },
+      {
+       "t": "Let us make sure we are all on the same page",
+       "vi": "You check agreement.",
+       "note": "Common in business and discussion."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "How was your first day?",
+       "r": "How was your first day?",
+       "vi": "Mikasa asks."
+      },
+      {
+       "who": "armin",
+       "t": "I was under pressure, but I broke the ice with a joke.",
+       "r": "I was under pressure, but I broke the ice with a joke.",
+       "vi": "Armin uses two idioms."
+      },
+      {
+       "who": "mikasa",
+       "t": "Did you make progress with the project?",
+       "r": "Did you make progress with the project?",
+       "vi": "Mikasa asks."
+      },
+      {
+       "who": "armin",
+       "t": "Yes, we are finally on the same page.",
+       "r": "Yes, we are finally on the same page.",
+       "vi": "Armin answers."
+      },
+      {
+       "who": "mikasa",
+       "t": "Taking everything into account, was it worth it?",
+       "r": "Taking everything into account, was it worth it?",
+       "vi": "Mikasa asks."
+      },
+      {
+       "who": "armin",
+       "t": "Definitely. It was a blessing in disguise.",
+       "r": "Definitely. It was a blessing in disguise.",
+       "vi": "Armin concludes."
+      }
+     ],
+     "grammar": {
+      "title": "Collocation: which words go together",
+      "body": "Verbs + nouns: **make** a decision / a mistake / progress · **do** homework / research / your best · **take** a risk / a break · **have** an impact.\nAdjectives + nouns: **heavy** rain · **strong** evidence · **vast** majority · **serious** concern.\nLearn **chunks**, not single words: *play a crucial role in*, *a wide range of*, *to a large extent*.\nUse idioms in Speaking only when they feel natural; do not force them in Writing."
+     }
+    },
+    {
+     "id": "en31",
+     "title": "Academic Vocabulary",
+     "desc": "High-value words for Reading and Writing",
+     "words": [
+      {
+       "t": "significant",
+       "vi": "large or important enough to notice",
+       "e": "📊"
+      },
+      {
+       "t": "contribute",
+       "vi": "to give something to help achieve a result",
+       "e": "🤝"
+      },
+      {
+       "t": "demonstrate",
+       "vi": "to show clearly",
+       "e": "🔬"
+      },
+      {
+       "t": "analyse",
+       "vi": "to study something in detail",
+       "e": "🧪"
+      },
+      {
+       "t": "establish",
+       "vi": "to start or set up; to prove",
+       "e": "🏛️"
+      },
+      {
+       "t": "indicate",
+       "vi": "to show or point to",
+       "e": "👉"
+      },
+      {
+       "t": "currently",
+       "vi": "at the present time",
+       "e": "⏳"
+      },
+      {
+       "t": "approximately",
+       "vi": "about; not exactly",
+       "e": "≈"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The study demonstrates a significant link between sleep and memory",
+       "vi": "You report research.",
+       "note": "**demonstrate / indicate / suggest** introduce findings."
+      },
+      {
+       "t": "Researchers analysed data from over ten thousand participants",
+       "vi": "You describe a method.",
+       "note": "**over** + number = more than."
+      },
+      {
+       "t": "This approach has been widely adopted across the industry",
+       "vi": "You describe acceptance.",
+       "note": "**widely adopted** = used by many."
+      },
+      {
+       "t": "The findings are consistent with earlier research",
+       "vi": "You compare results.",
+       "note": "**consistent with** = matching."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "What does the data indicate?",
+       "r": "What does the data indicate?",
+       "vi": "Hange asks about results."
+      },
+      {
+       "who": "armin",
+       "t": "It indicates that exercise contributes to better memory.",
+       "r": "It indicates that exercise contributes to better memory.",
+       "vi": "Armin explains."
+      },
+      {
+       "who": "hange",
+       "t": "How reliable is the study?",
+       "r": "How reliable is the study?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "armin",
+       "t": "It analysed approximately ten thousand people, so quite reliable.",
+       "r": "It analysed approximately ten thousand people, so quite reliable.",
+       "vi": "Armin answers."
+      },
+      {
+       "who": "hange",
+       "t": "Does it establish a cause?",
+       "r": "Does it establish a cause?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "armin",
+       "t": "Not exactly. It suggests a link, not proof.",
+       "r": "Not exactly. It suggests a link, not proof.",
+       "vi": "Armin is careful."
+      }
+     ],
+     "grammar": {
+      "title": "Academic style: precise and cautious",
+      "body": "Prefer precise verbs: **show → demonstrate**, **get → obtain**, **help → contribute to / facilitate**, **look at → examine / analyse**.\nReport cautiously: **suggest, indicate, appear to, tend to** (not *prove*).\nAvoid contractions and slang in Writing: **do not**, **cannot**, **a lot of → numerous / a great deal of**.\nUse nouns for ideas: **increase** (n.), **development**, **consumption**, **reduction**."
+     }
+    },
+    {
+     "id": "en32",
+     "title": "Formal Register & Hedging",
+     "desc": "Sounding careful, polite and academic",
+     "words": [
+      {
+       "t": "arguably",
+       "vi": "it can be argued that",
+       "e": "⚖️"
+      },
+      {
+       "t": "presumably",
+       "vi": "it is reasonable to suppose",
+       "e": "🤔"
+      },
+      {
+       "t": "substantially",
+       "vi": "to a great degree",
+       "e": "🏔️"
+      },
+      {
+       "t": "somewhat",
+       "vi": "to a small degree",
+       "e": "🔅"
+      },
+      {
+       "t": "allegedly",
+       "vi": "said to be true, but not proved",
+       "e": "🕵️"
+      },
+      {
+       "t": "typically",
+       "vi": "in most cases",
+       "e": "📏"
+      },
+      {
+       "t": "largely",
+       "vi": "mostly",
+       "e": "🌍"
+      },
+      {
+       "t": "virtually",
+       "vi": "almost",
+       "e": "🧮"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "This is arguably the most important factor",
+       "vi": "You state a claim carefully.",
+       "note": "**arguably** softens a strong claim."
+      },
+      {
+       "t": "It would appear that the policy has had little effect",
+       "vi": "You report an uncertain result.",
+       "note": "**It would appear that…** is very cautious and formal."
+      },
+      {
+       "t": "Prices have risen substantially over the past decade",
+       "vi": "You intensify with precision.",
+       "note": "**substantially / considerably / markedly** + verb."
+      },
+      {
+       "t": "The results are somewhat surprising",
+       "vi": "You soften an adjective.",
+       "note": "**somewhat / rather / fairly** reduce force."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "Is the new law effective?",
+       "r": "Is the new law effective?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "armin",
+       "t": "It appears to have reduced crime somewhat.",
+       "r": "It appears to have reduced crime somewhat.",
+       "vi": "Armin hedges."
+      },
+      {
+       "who": "erwin",
+       "t": "Can we say it is a success?",
+       "r": "Can we say it is a success?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "armin",
+       "t": "Arguably, but more evidence is needed.",
+       "r": "Arguably, but more evidence is needed.",
+       "vi": "Armin stays careful."
+      },
+      {
+       "who": "erwin",
+       "t": "What is typically the problem?",
+       "r": "What is typically the problem?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "armin",
+       "t": "Enforcement is largely inconsistent.",
+       "r": "Enforcement is largely inconsistent.",
+       "vi": "Armin gives a reason."
+      }
+     ],
+     "grammar": {
+      "title": "Hedging and boosting",
+      "body": "**Hedge** (soften): may, might, tend to, appear to, seem to, **it is possible that**, to some extent, somewhat, arguably.\n**Boost** (strengthen): clearly, undoubtedly, significantly, **there is no doubt that**.\nMix both: *This undoubtedly contributes to the problem, although other factors may also play a role.*\nAvoid absolutes: *everyone, always, never, nobody* → **most people, usually, rarely, few people**."
+     }
+    },
+    {
+     "id": "en33",
+     "title": "Complex Sentences",
+     "desc": "Nominalisation, participle clauses and subordination",
+     "words": [
+      {
+       "t": "nominalisation",
+       "vi": "turning a verb or adjective into a noun",
+       "e": "🔄"
+      },
+      {
+       "t": "consideration",
+       "vi": "careful thought; a factor to think about",
+       "e": "🧠"
+      },
+      {
+       "t": "implementation",
+       "vi": "the act of putting a plan into action",
+       "e": "🛠️"
+      },
+      {
+       "t": "despite",
+       "vi": "without being affected by",
+       "e": "🛡️"
+      },
+      {
+       "t": "given that",
+       "vi": "because of the fact that",
+       "e": "📎"
+      },
+      {
+       "t": "notwithstanding",
+       "vi": "in spite of",
+       "e": "🚧"
+      },
+      {
+       "t": "whereby",
+       "vi": "by which",
+       "e": "🔗"
+      },
+      {
+       "t": "namely",
+       "vi": "that is to say",
+       "e": "✍️"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The rapid growth of cities has put pressure on housing",
+       "vi": "You nominalise a verb.",
+       "note": "**grow → growth** makes the sentence more academic."
+      },
+      {
+       "t": "Having analysed the data, the researchers drew a conclusion",
+       "vi": "You use a participle clause.",
+       "note": "**Having + past participle** shows an earlier action."
+      },
+      {
+       "t": "Given that resources are limited, priorities must be set",
+       "vi": "You give a reason formally.",
+       "note": "**Given that** = since (formal)."
+      },
+      {
+       "t": "The scheme, which was introduced in 2015, has been a success",
+       "vi": "You add non-defining information.",
+       "note": "Commas around **which** clauses."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "Could you rewrite this more formally?",
+       "r": "Could you rewrite this more formally?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "levi",
+       "t": "People are using cars more, so pollution rises.",
+       "r": "People are using cars more, so pollution rises.",
+       "vi": "Levi gives a simple sentence."
+      },
+      {
+       "who": "hange",
+       "t": "Try a nominalisation.",
+       "r": "Try a nominalisation.",
+       "vi": "Hange hints."
+      },
+      {
+       "who": "levi",
+       "t": "The increased use of cars has led to higher pollution.",
+       "r": "The increased use of cars has led to higher pollution.",
+       "vi": "Levi improves it."
+      },
+      {
+       "who": "hange",
+       "t": "Much better. Add a participle clause.",
+       "r": "Much better. Add a participle clause.",
+       "vi": "Hange asks more."
+      },
+      {
+       "who": "levi",
+       "t": "Having grown rapidly, car use now dominates our cities.",
+       "r": "Having grown rapidly, car use now dominates our cities.",
+       "vi": "Levi finishes."
+      }
+     ],
+     "grammar": {
+      "title": "Making sentences more academic",
+      "body": "**Nominalisation**: *People decided quickly* → *The speed of the decision…* ; *We reduced emissions* → *The reduction in emissions…*\n**Participle clauses**: *Having finished, he left.* · *Walking home, I saw…* · *Built in 1900, the bridge is still used.*\n**Relative clauses** with prepositions: *the method by which results were collected*.\n**Subordinators**: given that, provided that, whereas, although, so that, in order to."
+     }
+    },
+    {
+     "id": "en34",
+     "title": "Society, Law & Government",
+     "desc": "Abstract topics for Task 2 and Speaking Part 3",
+     "words": [
+      {
+       "t": "legislation",
+       "vi": "laws as a group",
+       "e": "⚖️"
+      },
+      {
+       "t": "deterrent",
+       "vi": "something that stops people from doing something",
+       "e": "🚧"
+      },
+      {
+       "t": "inequality",
+       "vi": "unfair differences between groups",
+       "e": "📉"
+      },
+      {
+       "t": "welfare",
+       "vi": "help given by the state to people in need",
+       "e": "🏥"
+      },
+      {
+       "t": "citizen",
+       "vi": "a person who legally belongs to a country",
+       "e": "🪪"
+      },
+      {
+       "t": "regulation",
+       "vi": "an official rule",
+       "e": "📏"
+      },
+      {
+       "t": "infrastructure",
+       "vi": "basic systems such as roads and power",
+       "e": "🛤️"
+      },
+      {
+       "t": "accountable",
+       "vi": "responsible and having to explain your actions",
+       "e": "📝"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Stricter legislation may act as a deterrent to crime",
+       "vi": "You discuss a solution.",
+       "note": "**act as a deterrent** is a strong collocation."
+      },
+      {
+       "t": "Governments should be held accountable for their decisions",
+       "vi": "You state a principle.",
+       "note": "**be held accountable for** + noun."
+      },
+      {
+       "t": "The gap between the rich and the poor continues to widen",
+       "vi": "You describe inequality.",
+       "note": "**gap between… and…** + widen/narrow."
+      },
+      {
+       "t": "Investment in infrastructure stimulates economic growth",
+       "vi": "You state an effect.",
+       "note": "**stimulate** = encourage to grow."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "erwin",
+       "t": "Should criminals receive longer prison sentences?",
+       "r": "Should criminals receive longer prison sentences?",
+       "vi": "Erwin asks a Part 3 question."
+      },
+      {
+       "who": "historia",
+       "t": "Not necessarily. Rehabilitation is often more effective than punishment.",
+       "r": "Not necessarily. Rehabilitation is often more effective than punishment.",
+       "vi": "Historia answers."
+      },
+      {
+       "who": "erwin",
+       "t": "Why do you think so?",
+       "r": "Why do you think so?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "historia",
+       "t": "Because it addresses the root causes, such as poverty.",
+       "r": "Because it addresses the root causes, such as poverty.",
+       "vi": "Historia explains."
+      },
+      {
+       "who": "erwin",
+       "t": "Who should pay for such programmes?",
+       "r": "Who should pay for such programmes?",
+       "vi": "Erwin asks."
+      },
+      {
+       "who": "historia",
+       "t": "Primarily the government, since society as a whole benefits.",
+       "r": "Primarily the government, since society as a whole benefits.",
+       "vi": "Historia answers."
+      }
+     ],
+     "grammar": {
+      "title": "Abstract nouns and \"should\" statements",
+      "body": "Abstract nouns to know: **inequality, poverty, justice, welfare, legislation, accountability, corruption, opportunity**.\n**Should** structures: *Governments should…* · *It is the responsibility of … to…* · *More should be done to…*\nWeigh both sides: **While it is true that…, it must also be acknowledged that…**\nSupport with cause and effect, then a real or realistic example."
+     }
+    },
+    {
+     "id": "en35",
+     "title": "Speaking Part 2 & 3",
+     "desc": "Long turns, discussion and fluency",
+     "words": [
+      {
+       "t": "anecdote",
+       "vi": "a short interesting story about something real",
+       "e": "📖"
+      },
+      {
+       "t": "vivid",
+       "vi": "producing clear strong pictures in the mind",
+       "e": "🎨"
+      },
+      {
+       "t": "memorable",
+       "vi": "worth remembering",
+       "e": "⭐"
+      },
+      {
+       "t": "nostalgic",
+       "vi": "feeling happy and sad about the past",
+       "e": "🕰️"
+      },
+      {
+       "t": "to be honest",
+       "vi": "used before saying what you really think",
+       "e": "🗣️"
+      },
+      {
+       "t": "as far as I am concerned",
+       "vi": "in my opinion",
+       "e": "☝️"
+      },
+      {
+       "t": "it depends on",
+       "vi": "used when the answer is not simple",
+       "e": "⚖️"
+      },
+      {
+       "t": "come to think of it",
+       "vi": "used when you suddenly remember something",
+       "e": "💡"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "Let me describe a time when I felt really proud",
+       "vi": "You start a Part 2 story.",
+       "note": "A good opening: **Let me tell you about…** / **I would like to talk about…**"
+      },
+      {
+       "t": "As far as I am concerned, travel broadens the mind",
+       "vi": "You give an opinion.",
+       "note": "Opinion phrases keep you fluent and natural."
+      },
+      {
+       "t": "That is a tricky question, it depends on the situation",
+       "vi": "You buy time politely.",
+       "note": "Fillers like this sound natural and give you thinking time."
+      },
+      {
+       "t": "What really stuck in my mind was the atmosphere",
+       "vi": "You describe what you remember.",
+       "note": "**stick in your mind** = be remembered clearly."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "Describe a memorable journey you have taken.",
+       "r": "Describe a memorable journey you have taken.",
+       "vi": "Levi gives a Part 2 card."
+      },
+      {
+       "who": "eren",
+       "t": "I would like to talk about a trip to the mountains last summer.",
+       "r": "I would like to talk about a trip to the mountains last summer.",
+       "vi": "Eren starts."
+      },
+      {
+       "who": "levi",
+       "t": "What made it special?",
+       "r": "What made it special?",
+       "vi": "Levi asks."
+      },
+      {
+       "who": "eren",
+       "t": "To be honest, it was the people we met, which really stuck in my mind.",
+       "r": "To be honest, it was the people we met, which really stuck in my mind.",
+       "vi": "Eren explains."
+      },
+      {
+       "who": "levi",
+       "t": "Do you think travel changes people?",
+       "r": "Do you think travel changes people?",
+       "vi": "Levi moves to Part 3."
+      },
+      {
+       "who": "eren",
+       "t": "It depends, but generally it broadens the mind.",
+       "r": "It depends, but generally it broadens the mind.",
+       "vi": "Eren answers."
+      }
+     ],
+     "grammar": {
+      "title": "Structure of a high-band speaking answer",
+      "body": "**Part 2 (1–2 minutes)**: introduce → situation (who, when, where) → details → feelings → why it matters.\nUse **past tenses** for stories and **linking**: *at first, after that, eventually, looking back*.\n**Part 3**: answer + reason + example, then extend: **It depends on… For instance… In the long run…**\nFluency tips: slow down, paraphrase when you forget a word (**It is a thing you use to…**), use fillers sparingly."
+     }
+    },
+    {
+     "id": "en36",
+     "title": "Paraphrasing & Exam Strategy",
+     "desc": "Say the same thing in a different way",
+     "words": [
+      {
+       "t": "paraphrase",
+       "vi": "to say something in different words",
+       "e": "🔁"
+      },
+      {
+       "t": "synonym",
+       "vi": "a word with the same meaning as another",
+       "e": "🔤"
+      },
+      {
+       "t": "skim",
+       "vi": "to read quickly to get the main idea",
+       "e": "👀"
+      },
+      {
+       "t": "scan",
+       "vi": "to look quickly for specific information",
+       "e": "🔍"
+      },
+      {
+       "t": "infer",
+       "vi": "to work out something from clues",
+       "e": "🕵️"
+      },
+      {
+       "t": "gist",
+       "vi": "the main idea",
+       "e": "🎯"
+      },
+      {
+       "t": "distractor",
+       "vi": "a wrong answer that looks possible",
+       "e": "🪤"
+      },
+      {
+       "t": "proofread",
+       "vi": "to check a text for mistakes",
+       "e": "✅"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "The number of cars has risen dramatically",
+       "vi": "You paraphrase a trend.",
+       "note": "Original: *Car numbers increased sharply.* Change the **words** and the **structure**."
+      },
+      {
+       "t": "It is generally agreed that exercise is beneficial",
+       "vi": "You paraphrase an opinion.",
+       "note": "*Most people think exercise is good* → more formal."
+      },
+      {
+       "t": "Many people are in favour of stricter rules",
+       "vi": "You paraphrase support.",
+       "note": "**be in favour of** = support."
+      },
+      {
+       "t": "Scan the text for names, dates and numbers first",
+       "vi": "You give a Reading tip.",
+       "note": "**Scan** for details; **skim** for the gist."
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "Paraphrase this: Pollution is a serious problem.",
+       "r": "Paraphrase this: Pollution is a serious problem.",
+       "vi": "Hange sets a task."
+      },
+      {
+       "who": "armin",
+       "t": "Environmental damage poses a significant threat.",
+       "r": "Environmental damage poses a significant threat.",
+       "vi": "Armin paraphrases."
+      },
+      {
+       "who": "hange",
+       "t": "Good. How do you handle a hard Reading question?",
+       "r": "Good. How do you handle a hard Reading question?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "armin",
+       "t": "I scan for keywords and then read around them.",
+       "r": "I scan for keywords and then read around them.",
+       "vi": "Armin explains."
+      },
+      {
+       "who": "hange",
+       "t": "And before you hand in your essay?",
+       "r": "And before you hand in your essay?",
+       "vi": "Hange asks."
+      },
+      {
+       "who": "armin",
+       "t": "I proofread for grammar and spelling errors.",
+       "r": "I proofread for grammar and spelling errors.",
+       "vi": "Armin answers."
+      }
+     ],
+     "grammar": {
+      "title": "Paraphrase techniques and exam habits",
+      "body": "**Synonyms**: increase → rise/grow · important → crucial/vital · problem → issue/challenge.\n**Word forms**: *The cost is high* → *The high cost* / *Costs are high*. **Change structure**: active ↔ passive, clauses ↔ phrases.\n**Reading**: skim for gist → scan for keywords → check **distractors** (words that look the same but mean something different).\n**Writing**: plan 5 minutes, write, **proofread 3 minutes** (tenses, articles, plurals, spelling)."
+     }
+    }
+   ]
+  }
+ ]
+}

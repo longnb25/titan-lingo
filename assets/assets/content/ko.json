@@ -1,0 +1,724 @@
+{
+ "id": "ko",
+ "name": "Korean",
+ "flag": "🇰🇷",
+ "tts": "ko-KR",
+ "stt": "ko-KR",
+ "spaced": true,
+ "exam": "TOPIK",
+ "goal": "TOPIK I → II · starts from Hangul",
+ "sections": [
+  {
+   "wall": "maria",
+   "title": "Hangul & first sentences",
+   "units": [
+    {
+     "id": "ko1",
+     "title": "한글",
+     "desc": "Meet Hangul and say hello",
+     "words": [
+      {
+       "t": "아이",
+       "vi": "child",
+       "e": "🧒",
+       "r": "ai"
+      },
+      {
+       "t": "우유",
+       "vi": "milk",
+       "e": "🥛",
+       "r": "uyu"
+      },
+      {
+       "t": "나무",
+       "vi": "tree",
+       "e": "🌳",
+       "r": "namu"
+      },
+      {
+       "t": "바다",
+       "vi": "sea",
+       "e": "🌊",
+       "r": "bada"
+      },
+      {
+       "t": "사과",
+       "vi": "apple",
+       "e": "🍎",
+       "r": "sagwa"
+      },
+      {
+       "t": "모자",
+       "vi": "hat",
+       "e": "🧢",
+       "r": "moja"
+      },
+      {
+       "t": "고기",
+       "vi": "meat",
+       "e": "🥩",
+       "r": "gogi"
+      },
+      {
+       "t": "하나",
+       "vi": "one (native Korean number)",
+       "e": "1️⃣",
+       "r": "hana"
+      },
+      {
+       "t": "안녕하세요",
+       "vi": "hello",
+       "e": "👋",
+       "r": "annyeonghaseyo"
+      },
+      {
+       "t": "감사합니다",
+       "vi": "thank you",
+       "e": "🙏",
+       "r": "gamsahamnida"
+      },
+      {
+       "t": "안녕히 가세요",
+       "vi": "goodbye (to someone leaving)",
+       "e": "🚶",
+       "r": "annyeonghi gaseyo"
+      },
+      {
+       "t": "안녕히 계세요",
+       "vi": "goodbye (to someone staying)",
+       "e": "🏠",
+       "r": "annyeonghi gyeseyo"
+      },
+      {
+       "t": "네",
+       "vi": "yes",
+       "e": "✅",
+       "r": "ne"
+      },
+      {
+       "t": "아니요",
+       "vi": "no",
+       "e": "❌",
+       "r": "aniyo"
+      },
+      {
+       "t": "괜찮아요",
+       "vi": "it’s okay; I’m fine",
+       "e": "👌",
+       "r": "gwaenchanayo"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "안녕하세요",
+       "vi": "Hello.",
+       "gloss": "hello",
+       "note": "The most useful greeting. It is polite at any time of day.",
+       "r": "annyeonghaseyo"
+      },
+      {
+       "t": "감사합니다",
+       "vi": "Thank you.",
+       "gloss": "thank you",
+       "note": "A formal, very polite thank-you.",
+       "r": "gamsahamnida"
+      },
+      {
+       "t": "안녕히 가세요",
+       "vi": "Goodbye (to someone who is leaving).",
+       "gloss": "peacefully|please go",
+       "note": "You are the one staying.",
+       "r": "annyeonghi gaseyo"
+      },
+      {
+       "t": "안녕히 계세요",
+       "vi": "Goodbye (to someone who is staying).",
+       "gloss": "peacefully|please stay",
+       "note": "You are the one leaving.",
+       "r": "annyeonghi gyeseyo"
+      },
+      {
+       "t": "네 감사합니다",
+       "vi": "Yes, thank you.",
+       "gloss": "yes|thank you",
+       "r": "ne gamsahamnida"
+      },
+      {
+       "t": "아니요 괜찮아요",
+       "vi": "No, it’s okay.",
+       "gloss": "no|it’s fine",
+       "note": "괜찮아요 = “it’s fine / I’m okay”.",
+       "r": "aniyo gwaenchanayo"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "안녕하세요.",
+       "r": "Annyeonghaseyo.",
+       "vi": "Hello."
+      },
+      {
+       "who": "eren",
+       "t": "안녕하세요. 감사합니다.",
+       "r": "Annyeonghaseyo. Gamsahamnida.",
+       "vi": "Hello. Thank you."
+      },
+      {
+       "who": "levi",
+       "t": "안녕히 가세요.",
+       "r": "Annyeonghi gaseyo.",
+       "vi": "Goodbye (take care on your way)."
+      }
+     ],
+     "grammar": {
+      "title": "How Hangul syllables are built",
+      "body": "Each syllable is a block: **consonant + vowel** (+ a **final consonant**, called **patchim**).\nㅅ + ㅏ = **사** · ㄱ + ㅗ = **고** · add ㄴ at the bottom: 사 → **산**.\nVertical vowels (ㅏ ㅣ) sit to the right of the consonant; horizontal vowels (ㅗ ㅜ) sit underneath it.\nㅇ at the start of a syllable is silent. At the end it sounds like **ng**."
+     }
+    },
+    {
+     "id": "ko2",
+     "title": "자기소개",
+     "desc": "Introducing yourself",
+     "words": [
+      {
+       "t": "저",
+       "vi": "I (polite)",
+       "e": "🙋",
+       "r": "jeo"
+      },
+      {
+       "t": "이름",
+       "vi": "name",
+       "e": "🏷️",
+       "r": "ireum"
+      },
+      {
+       "t": "학생",
+       "vi": "student",
+       "e": "🎓",
+       "r": "haksaeng"
+      },
+      {
+       "t": "선생님",
+       "vi": "teacher",
+       "e": "👩‍🏫",
+       "r": "seonsaengnim"
+      },
+      {
+       "t": "한국",
+       "vi": "Korea",
+       "e": "🇰🇷",
+       "r": "hanguk"
+      },
+      {
+       "t": "베트남",
+       "vi": "Vietnam",
+       "e": "🇻🇳",
+       "r": "beteunam"
+      },
+      {
+       "t": "사람",
+       "vi": "person",
+       "e": "🧑",
+       "r": "saram"
+      },
+      {
+       "t": "친구",
+       "vi": "friend",
+       "e": "🧑‍🤝‍🧑",
+       "r": "chingu"
+      },
+      {
+       "t": "뭐",
+       "vi": "what",
+       "e": "❓",
+       "r": "mwo"
+      },
+      {
+       "t": "만나서 반갑습니다",
+       "vi": "nice to meet you",
+       "e": "🤝",
+       "r": "mannaseo bangapseumnida"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "저는 학생이에요",
+       "vi": "I am a student.",
+       "gloss": "I (topic)|am a student",
+       "note": "**N이에요 / N예요** = “am / is N”. **는** marks the topic.",
+       "r": "jeoneun haksaengieyo"
+      },
+      {
+       "t": "이름이 뭐예요",
+       "vi": "What is your name?",
+       "gloss": "name (subject)|what is it",
+       "r": "ireumi mwoyeyo"
+      },
+      {
+       "t": "저는 베트남 사람이에요",
+       "vi": "I am Vietnamese.",
+       "gloss": "I (topic)|Vietnam|am a person",
+       "r": "jeoneun beteunam saramieyo"
+      },
+      {
+       "t": "만나서 반갑습니다",
+       "vi": "Nice to meet you.",
+       "gloss": "meeting|glad",
+       "note": "Said when you meet someone for the first time.",
+       "r": "mannaseo bangapseumnida"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "이름이 뭐예요?",
+       "r": "Ireumi mwoyeyo?",
+       "vi": "What is your name?"
+      },
+      {
+       "who": "armin",
+       "t": "저는 아르민이에요.",
+       "r": "Jeoneun areuminieyo.",
+       "vi": "I am Armin."
+      },
+      {
+       "who": "mikasa",
+       "t": "저는 학생이에요.",
+       "r": "Jeoneun haksaengieyo.",
+       "vi": "I am a student."
+      },
+      {
+       "who": "armin",
+       "t": "만나서 반갑습니다.",
+       "r": "Mannaseo bangapseumnida.",
+       "vi": "Nice to meet you."
+      }
+     ],
+     "grammar": {
+      "title": "N이에요 / N예요 and the topic marker 은/는",
+      "body": "**N이에요** (after a consonant) / **N예요** (after a vowel) = “am / is / are N”.\n학생**이에요** = I am a student. 의사**예요** = I am a doctor.\n**은 / 는** marks the topic: 저**는** (after a vowel), 학생**은** (after a consonant).\nAsk a name: 이름이 **뭐예요**? = What is your name?"
+     }
+    },
+    {
+     "id": "ko3",
+     "title": "숫자와 가격",
+     "desc": "Numbers and prices",
+     "words": [
+      {
+       "t": "일",
+       "vi": "one (Sino-Korean)",
+       "e": "1️⃣",
+       "r": "il"
+      },
+      {
+       "t": "이",
+       "vi": "two (Sino-Korean)",
+       "e": "2️⃣",
+       "r": "i"
+      },
+      {
+       "t": "삼",
+       "vi": "three (Sino-Korean)",
+       "e": "3️⃣",
+       "r": "sam"
+      },
+      {
+       "t": "사",
+       "vi": "four (Sino-Korean)",
+       "e": "4️⃣",
+       "r": "sa"
+      },
+      {
+       "t": "오",
+       "vi": "five (Sino-Korean)",
+       "e": "5️⃣",
+       "r": "o"
+      },
+      {
+       "t": "십",
+       "vi": "ten (Sino-Korean)",
+       "e": "🔟",
+       "r": "sip"
+      },
+      {
+       "t": "원",
+       "vi": "won (Korean money)",
+       "e": "💴",
+       "r": "won"
+      },
+      {
+       "t": "비싸다",
+       "vi": "expensive",
+       "e": "💰",
+       "r": "bissada"
+      },
+      {
+       "t": "이거",
+       "vi": "this (thing)",
+       "e": "👇",
+       "r": "igeo"
+      },
+      {
+       "t": "얼마",
+       "vi": "how much",
+       "e": "💰",
+       "r": "eolma"
+      },
+      {
+       "t": "천",
+       "vi": "thousand",
+       "e": "🔢",
+       "r": "cheon"
+      },
+      {
+       "t": "너무",
+       "vi": "too; very",
+       "e": "‼️",
+       "r": "neomu"
+      },
+      {
+       "t": "그럼",
+       "vi": "then; in that case",
+       "e": "➡️",
+       "r": "geureom"
+      },
+      {
+       "t": "주세요",
+       "vi": "please give me",
+       "e": "🙏",
+       "r": "juseyo"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "이거 얼마예요",
+       "vi": "How much is this?",
+       "gloss": "this|how much is it",
+       "r": "igeo eolmayeyo"
+      },
+      {
+       "t": "삼천 원이에요",
+       "vi": "It is 3,000 won.",
+       "gloss": "3,000|it is won",
+       "note": "**천** = thousand.",
+       "r": "samcheon woninieyo"
+      },
+      {
+       "t": "이거 주세요",
+       "vi": "Please give me this one.",
+       "gloss": "this|please give",
+       "note": "**N 주세요** = Please give me N.",
+       "r": "igeo juseyo"
+      },
+      {
+       "t": "너무 비싸요",
+       "vi": "It is too expensive.",
+       "gloss": "too|expensive",
+       "r": "neomu bissayo"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "sasha",
+       "t": "이거 얼마예요?",
+       "r": "Igeo eolmayeyo?",
+       "vi": "How much is this?"
+      },
+      {
+       "who": "jean",
+       "t": "삼천 원이에요.",
+       "r": "Samcheon woninieyo.",
+       "vi": "It is 3,000 won."
+      },
+      {
+       "who": "sasha",
+       "t": "너무 비싸요.",
+       "r": "Neomu bissayo.",
+       "vi": "It is too expensive."
+      },
+      {
+       "who": "jean",
+       "t": "그럼 이천 원이에요.",
+       "r": "Geureom icheon woninieyo.",
+       "vi": "Then it is 2,000 won."
+      }
+     ],
+     "grammar": {
+      "title": "Sino-Korean numbers and 주세요",
+      "body": "Sino-Korean numbers are used for money, dates and phone numbers: 일 이 삼 사 오 육 칠 팔 구 십.\n**천** = thousand, **만** = ten thousand. 삼천 원 = 3,000 won.\n**N 주세요** = Please give me N: 이거 **주세요**."
+     }
+    },
+    {
+     "id": "ko4",
+     "title": "음식",
+     "desc": "Food and ordering",
+     "words": [
+      {
+       "t": "물",
+       "vi": "water",
+       "e": "💧",
+       "r": "mul"
+      },
+      {
+       "t": "밥",
+       "vi": "rice / a meal",
+       "e": "🍚",
+       "r": "bap"
+      },
+      {
+       "t": "김치",
+       "vi": "kimchi",
+       "e": "🥬",
+       "r": "gimchi"
+      },
+      {
+       "t": "커피",
+       "vi": "coffee",
+       "e": "☕",
+       "r": "keopi"
+      },
+      {
+       "t": "빵",
+       "vi": "bread",
+       "e": "🍞",
+       "r": "ppang"
+      },
+      {
+       "t": "라면",
+       "vi": "instant noodles",
+       "e": "🍜",
+       "r": "ramyeon"
+      },
+      {
+       "t": "맛있다",
+       "vi": "delicious",
+       "e": "😋",
+       "r": "masitda"
+      },
+      {
+       "t": "먹다",
+       "vi": "to eat",
+       "e": "🍽️",
+       "r": "meokda"
+      },
+      {
+       "t": "여기",
+       "vi": "here",
+       "e": "📍",
+       "r": "yeogi"
+      },
+      {
+       "t": "잔",
+       "vi": "cup; glass (counter)",
+       "e": "☕",
+       "r": "jan"
+      },
+      {
+       "t": "맛있게 드세요",
+       "vi": "enjoy your meal",
+       "e": "🍽️",
+       "r": "masitge deuseyo"
+      },
+      {
+       "t": "한",
+       "vi": "one (before a counter)",
+       "e": "1️⃣",
+       "r": "han"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "물 주세요",
+       "vi": "Water, please.",
+       "gloss": "water|please give",
+       "r": "mul juseyo"
+      },
+      {
+       "t": "커피 한 잔 주세요",
+       "vi": "One cup of coffee, please.",
+       "gloss": "coffee|one|cup|please give",
+       "r": "keopi han jan juseyo"
+      },
+      {
+       "t": "김치가 맛있어요",
+       "vi": "The kimchi is delicious.",
+       "gloss": "kimchi (subject)|is delicious",
+       "note": "**가** marks the subject.",
+       "r": "gimchiga masisseoyo"
+      },
+      {
+       "t": "저는 밥을 먹어요",
+       "vi": "I eat rice.",
+       "gloss": "I (topic)|rice (object)|eat",
+       "note": "**을** marks the object.",
+       "r": "jeoneun bapeul meogeoyo"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "sasha",
+       "t": "물 주세요.",
+       "r": "Mul juseyo.",
+       "vi": "Water, please."
+      },
+      {
+       "who": "levi",
+       "t": "네, 여기 있어요.",
+       "r": "Ne, yeogi isseoyo.",
+       "vi": "Yes, here you go."
+      },
+      {
+       "who": "sasha",
+       "t": "커피도 한 잔 주세요.",
+       "r": "Keopido han jan juseyo.",
+       "vi": "One coffee too, please."
+      },
+      {
+       "who": "levi",
+       "t": "네, 맛있게 드세요.",
+       "r": "Ne, masitge deuseyo.",
+       "vi": "Yes, enjoy your meal."
+      }
+     ],
+     "grammar": {
+      "title": "Object marker 을/를 and subject marker 이/가",
+      "body": "**을 / 를** marks the object: 밥**을** 먹어요 (after a consonant), 커피**를** 마셔요 (after a vowel).\n**이 / 가** marks the subject: 김치**가** 맛있어요.\n**-아요 / -어요** is the polite everyday ending: 먹다 → 먹**어요**."
+     }
+    },
+    {
+     "id": "ko5",
+     "title": "장소",
+     "desc": "Places and actions",
+     "words": [
+      {
+       "t": "집",
+       "vi": "house / home",
+       "e": "🏠",
+       "r": "jip"
+      },
+      {
+       "t": "학교",
+       "vi": "school",
+       "e": "🏫",
+       "r": "hakgyo"
+      },
+      {
+       "t": "회사",
+       "vi": "company / office",
+       "e": "🏢",
+       "r": "hoesa"
+      },
+      {
+       "t": "가다",
+       "vi": "to go",
+       "e": "🚶",
+       "r": "gada"
+      },
+      {
+       "t": "오다",
+       "vi": "to come",
+       "e": "🏃",
+       "r": "oda"
+      },
+      {
+       "t": "마시다",
+       "vi": "to drink",
+       "e": "🥤",
+       "r": "masida"
+      },
+      {
+       "t": "공부하다",
+       "vi": "to study",
+       "e": "📚",
+       "r": "gongbuhada"
+      },
+      {
+       "t": "내일",
+       "vi": "tomorrow",
+       "e": "📆",
+       "r": "naeil"
+      },
+      {
+       "t": "어디",
+       "vi": "where",
+       "e": "📍",
+       "r": "eodi"
+      },
+      {
+       "t": "있어요",
+       "vi": "there is; to be (somewhere)",
+       "e": "📌",
+       "r": "isseoyo"
+      },
+      {
+       "t": "내일 봐요",
+       "vi": "see you tomorrow",
+       "e": "👋",
+       "r": "naeil bwayo"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "학교에 가요",
+       "vi": "I go to school.",
+       "gloss": "school (to)|go",
+       "note": "**에** marks a destination.",
+       "r": "hakgyoe gayo"
+      },
+      {
+       "t": "집에 있어요",
+       "vi": "I am at home.",
+       "gloss": "home (at)|be",
+       "note": "**에** also marks a location.",
+       "r": "jibe isseoyo"
+      },
+      {
+       "t": "저는 커피를 마셔요",
+       "vi": "I drink coffee.",
+       "gloss": "I (topic)|coffee (object)|drink",
+       "r": "jeoneun keopireul masyeoyo"
+      },
+      {
+       "t": "회사에 가요",
+       "vi": "I go to the office.",
+       "gloss": "company (to)|go",
+       "r": "hoesae gayo"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "jean",
+       "t": "어디에 가요?",
+       "r": "Eodie gayo?",
+       "vi": "Where are you going?"
+      },
+      {
+       "who": "connie",
+       "t": "학교에 가요.",
+       "r": "Hakgyoe gayo.",
+       "vi": "I am going to school."
+      },
+      {
+       "who": "jean",
+       "t": "저는 집에 있어요.",
+       "r": "Jeoneun jibe isseoyo.",
+       "vi": "I am staying at home."
+      },
+      {
+       "who": "connie",
+       "t": "내일 봐요.",
+       "r": "Naeil bwayo.",
+       "vi": "See you tomorrow."
+      }
+     ],
+     "grammar": {
+      "title": "에 (to / at) and basic verbs",
+      "body": "**에** marks a destination or a location: 학교**에** 가요 (go to school), 집**에** 있어요 (be at home).\n있다 = to be / to have, 없다 = not to be / not to have.\nPolite forms: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요."
+     }
+    }
+   ]
+  }
+ ]
+}

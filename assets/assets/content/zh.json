@@ -1,0 +1,707 @@
+{
+ "id": "zh",
+ "name": "Chinese",
+ "flag": "🇨🇳",
+ "tts": "zh-CN",
+ "stt": "zh-CN",
+ "spaced": false,
+ "exam": "HSK",
+ "goal": "HSK 1 → 3 · starts from pinyin",
+ "sections": [
+  {
+   "wall": "maria",
+   "title": "Pinyin & first sentences",
+   "units": [
+    {
+     "id": "zh1",
+     "title": "你好",
+     "desc": "Greetings and tones",
+     "words": [
+      {
+       "t": "你好",
+       "vi": "hello",
+       "e": "👋",
+       "r": "nǐ hǎo"
+      },
+      {
+       "t": "谢谢",
+       "vi": "thank you",
+       "e": "🙏",
+       "r": "xièxie"
+      },
+      {
+       "t": "不客气",
+       "vi": "you’re welcome",
+       "e": "😊",
+       "r": "bú kèqi"
+      },
+      {
+       "t": "对不起",
+       "vi": "sorry",
+       "e": "🙇",
+       "r": "duìbuqǐ"
+      },
+      {
+       "t": "再见",
+       "vi": "goodbye",
+       "e": "🚪",
+       "r": "zàijiàn"
+      },
+      {
+       "t": "请",
+       "vi": "please",
+       "e": "🙏",
+       "r": "qǐng",
+       "note": "Also means “to invite”."
+      },
+      {
+       "t": "好",
+       "vi": "good / well",
+       "e": "👍",
+       "r": "hǎo"
+      },
+      {
+       "t": "我",
+       "vi": "I / me",
+       "e": "🙋",
+       "r": "wǒ"
+      },
+      {
+       "t": "你",
+       "vi": "you",
+       "e": "👉",
+       "r": "nǐ"
+      },
+      {
+       "t": "很",
+       "vi": "very",
+       "e": "‼️",
+       "r": "hěn"
+      },
+      {
+       "t": "吗",
+       "vi": "(yes/no question particle)",
+       "e": "❔",
+       "r": "ma"
+      },
+      {
+       "t": "叫",
+       "vi": "to be called",
+       "e": "📛",
+       "r": "jiào"
+      },
+      {
+       "t": "什么",
+       "vi": "what",
+       "e": "❓",
+       "r": "shénme"
+      },
+      {
+       "t": "名字",
+       "vi": "name",
+       "e": "🏷️",
+       "r": "míngzi"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "你|好|吗",
+       "vi": "How are you?",
+       "gloss": "you|good|(question)",
+       "note": "**吗** at the end turns a statement into a yes/no question.",
+       "r": "nǐ hǎo ma"
+      },
+      {
+       "t": "我|很|好",
+       "vi": "I am very well.",
+       "gloss": "I|very|good",
+       "note": "**很** goes before adjectives and links them to the subject.",
+       "r": "wǒ hěn hǎo"
+      },
+      {
+       "t": "谢谢|你",
+       "vi": "Thank you.",
+       "gloss": "thank|you",
+       "r": "xièxie nǐ"
+      },
+      {
+       "t": "你|叫|什么|名字",
+       "vi": "What is your name?",
+       "gloss": "you|are called|what|name",
+       "r": "nǐ jiào shénme míngzi"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "levi",
+       "t": "你好！",
+       "r": "Nǐ hǎo!",
+       "vi": "Hello!"
+      },
+      {
+       "who": "eren",
+       "t": "你好！你好吗？",
+       "r": "Nǐ hǎo! Nǐ hǎo ma?",
+       "vi": "Hello! How are you?"
+      },
+      {
+       "who": "levi",
+       "t": "我很好，谢谢。",
+       "r": "Wǒ hěn hǎo, xièxie.",
+       "vi": "I am very well, thanks."
+      },
+      {
+       "who": "eren",
+       "t": "不客气。再见！",
+       "r": "Bú kèqi. Zàijiàn!",
+       "vi": "You’re welcome. Goodbye!"
+      }
+     ],
+     "grammar": {
+      "title": "The 4 tones and 吗",
+      "body": "Chinese has 4 tones plus a neutral tone: **mā** (1, high and flat), **má** (2, rising), **mǎ** (3, dip then rise), **mà** (4, sharp fall).\n**吗** at the end turns a statement into a yes/no question: 你好**吗**？ = How are you?\n**很** (very) usually sits before an adjective: 我**很**好。 = I am (very) well."
+     }
+    },
+    {
+     "id": "zh2",
+     "title": "自我介绍",
+     "desc": "Introducing yourself",
+     "words": [
+      {
+       "t": "是",
+       "vi": "to be",
+       "e": "🟰",
+       "r": "shì"
+      },
+      {
+       "t": "不",
+       "vi": "not",
+       "e": "❌",
+       "r": "bù"
+      },
+      {
+       "t": "人",
+       "vi": "person",
+       "e": "🧑",
+       "r": "rén"
+      },
+      {
+       "t": "学生",
+       "vi": "student",
+       "e": "🎓",
+       "r": "xuésheng"
+      },
+      {
+       "t": "老师",
+       "vi": "teacher",
+       "e": "👩‍🏫",
+       "r": "lǎoshī"
+      },
+      {
+       "t": "中国",
+       "vi": "China",
+       "e": "🇨🇳",
+       "r": "Zhōngguó"
+      },
+      {
+       "t": "越南",
+       "vi": "Vietnam",
+       "e": "🇻🇳",
+       "r": "Yuènán"
+      },
+      {
+       "t": "朋友",
+       "vi": "friend",
+       "e": "🧑‍🤝‍🧑",
+       "r": "péngyou"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "我|是|学生",
+       "vi": "I am a student.",
+       "gloss": "I|am|student",
+       "r": "wǒ shì xuésheng"
+      },
+      {
+       "t": "我|不是|老师",
+       "vi": "I am not a teacher.",
+       "gloss": "I|am not|teacher",
+       "note": "不 turns into **bú** before a 4th-tone syllable.",
+       "r": "wǒ bú shì lǎoshī"
+      },
+      {
+       "t": "我|是|越南|人",
+       "vi": "I am Vietnamese.",
+       "gloss": "I|am|Vietnam|person",
+       "note": "Country + 人 = a person from there.",
+       "r": "wǒ shì Yuènán rén"
+      },
+      {
+       "t": "你|是|中国|人|吗",
+       "vi": "Are you Chinese?",
+       "gloss": "you|are|China|person|(question)",
+       "r": "nǐ shì Zhōngguó rén ma"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "mikasa",
+       "t": "你是学生吗？",
+       "r": "Nǐ shì xuésheng ma?",
+       "vi": "Are you a student?"
+      },
+      {
+       "who": "armin",
+       "t": "是，我是学生。",
+       "r": "Shì, wǒ shì xuésheng.",
+       "vi": "Yes, I am a student."
+      },
+      {
+       "who": "mikasa",
+       "t": "你是中国人吗？",
+       "r": "Nǐ shì Zhōngguórén ma?",
+       "vi": "Are you Chinese?"
+      },
+      {
+       "who": "armin",
+       "t": "不是，我是越南人。",
+       "r": "Bú shì, wǒ shì Yuènánrén.",
+       "vi": "No, I am Vietnamese."
+      }
+     ],
+     "grammar": {
+      "title": "是 and the negative 不",
+      "body": "**A 是 B** = A is B: 我**是**学生。\nNegative: **不是**: 我**不是**老师。 = I am not a teacher.\n不 becomes **bú** before a 4th-tone syllable: 不是 = **bú**shì.\nCountry + 人 = a person from there: 越南**人** = a Vietnamese person."
+     }
+    },
+    {
+     "id": "zh3",
+     "title": "数字和价格",
+     "desc": "Numbers and prices",
+     "words": [
+      {
+       "t": "一",
+       "vi": "one",
+       "e": "1️⃣",
+       "r": "yī"
+      },
+      {
+       "t": "二",
+       "vi": "two",
+       "e": "2️⃣",
+       "r": "èr"
+      },
+      {
+       "t": "三",
+       "vi": "three",
+       "e": "3️⃣",
+       "r": "sān"
+      },
+      {
+       "t": "四",
+       "vi": "four",
+       "e": "4️⃣",
+       "r": "sì"
+      },
+      {
+       "t": "五",
+       "vi": "five",
+       "e": "5️⃣",
+       "r": "wǔ"
+      },
+      {
+       "t": "八",
+       "vi": "eight",
+       "e": "8️⃣",
+       "r": "bā"
+      },
+      {
+       "t": "十",
+       "vi": "ten",
+       "e": "🔟",
+       "r": "shí"
+      },
+      {
+       "t": "块",
+       "vi": "yuan (money unit)",
+       "e": "💴",
+       "r": "kuài"
+      },
+      {
+       "t": "这个",
+       "vi": "this (one)",
+       "e": "👇",
+       "r": "zhège"
+      },
+      {
+       "t": "多少",
+       "vi": "how much; how many",
+       "e": "🔢",
+       "r": "duōshao"
+      },
+      {
+       "t": "钱",
+       "vi": "money",
+       "e": "💰",
+       "r": "qián"
+      },
+      {
+       "t": "太",
+       "vi": "too (much)",
+       "e": "‼️",
+       "r": "tài"
+      },
+      {
+       "t": "贵",
+       "vi": "expensive",
+       "e": "💸",
+       "r": "guì"
+      },
+      {
+       "t": "要",
+       "vi": "to want",
+       "e": "🙋",
+       "r": "yào"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "这个|多少|钱",
+       "vi": "How much is this?",
+       "gloss": "this|how much|money",
+       "r": "zhège duōshao qián"
+      },
+      {
+       "t": "十|块",
+       "vi": "Ten yuan.",
+       "gloss": "ten|yuan",
+       "r": "shí kuài"
+      },
+      {
+       "t": "太|贵|了",
+       "vi": "That is too expensive.",
+       "gloss": "too|expensive|(change marker)",
+       "note": "**太 … 了** = too …",
+       "r": "tài guì le"
+      },
+      {
+       "t": "我|要|这个",
+       "vi": "I want this one.",
+       "gloss": "I|want|this",
+       "r": "wǒ yào zhège"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "sasha",
+       "t": "这个多少钱？",
+       "r": "Zhège duōshao qián?",
+       "vi": "How much is this?"
+      },
+      {
+       "who": "jean",
+       "t": "十块。",
+       "r": "Shí kuài.",
+       "vi": "Ten yuan."
+      },
+      {
+       "who": "sasha",
+       "t": "太贵了！",
+       "r": "Tài guì le!",
+       "vi": "That is too expensive!"
+      },
+      {
+       "who": "jean",
+       "t": "八块吧。",
+       "r": "Bā kuài ba.",
+       "vi": "Let’s say eight yuan then."
+      }
+     ],
+     "grammar": {
+      "title": "Numbers, 多少钱 and 太…了",
+      "body": "Numbers: 一 二 三 四 五 六 七 八 九 十. 11 = **十一**, 20 = **二十**.\nAsk a price: **多少钱**？ Answer: number + **块**.\n**太 + adjective + 了** = too …: 太**贵了** (too expensive), 太**好了** (so great).\n**要** = want (to buy): 我**要**这个。"
+     }
+    },
+    {
+     "id": "zh4",
+     "title": "吃和喝",
+     "desc": "Eating and drinking",
+     "words": [
+      {
+       "t": "水",
+       "vi": "water",
+       "e": "💧",
+       "r": "shuǐ"
+      },
+      {
+       "t": "茶",
+       "vi": "tea",
+       "e": "🍵",
+       "r": "chá"
+      },
+      {
+       "t": "咖啡",
+       "vi": "coffee",
+       "e": "☕",
+       "r": "kāfēi"
+      },
+      {
+       "t": "米饭",
+       "vi": "cooked rice",
+       "e": "🍚",
+       "r": "mǐfàn"
+      },
+      {
+       "t": "面条",
+       "vi": "noodles",
+       "e": "🍜",
+       "r": "miàntiáo"
+      },
+      {
+       "t": "苹果",
+       "vi": "apple",
+       "e": "🍎",
+       "r": "píngguǒ"
+      },
+      {
+       "t": "吃",
+       "vi": "to eat",
+       "e": "🍽️",
+       "r": "chī"
+      },
+      {
+       "t": "喝",
+       "vi": "to drink",
+       "e": "🥤",
+       "r": "hē"
+      },
+      {
+       "t": "想",
+       "vi": "would like to",
+       "e": "💭",
+       "r": "xiǎng"
+      },
+      {
+       "t": "杯",
+       "vi": "cup (measure word)",
+       "e": "☕",
+       "r": "bēi"
+      },
+      {
+       "t": "好吃",
+       "vi": "tasty",
+       "e": "😋",
+       "r": "hǎochī"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "我|想|喝|水",
+       "vi": "I want to drink water.",
+       "gloss": "I|would like to|drink|water",
+       "r": "wǒ xiǎng hē shuǐ"
+      },
+      {
+       "t": "我|要|一|杯|咖啡",
+       "vi": "I would like a cup of coffee.",
+       "gloss": "I|want|one|cup|coffee",
+       "note": "**杯** is the measure word for cups.",
+       "r": "wǒ yào yì bēi kāfēi"
+      },
+      {
+       "t": "你|吃|米饭|吗",
+       "vi": "Do you eat rice?",
+       "gloss": "you|eat|rice|(question)",
+       "r": "nǐ chī mǐfàn ma"
+      },
+      {
+       "t": "很|好吃",
+       "vi": "Very tasty.",
+       "gloss": "very|tasty",
+       "r": "hěn hǎochī"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "hange",
+       "t": "你想喝什么？",
+       "r": "Nǐ xiǎng hē shénme?",
+       "vi": "What would you like to drink?"
+      },
+      {
+       "who": "sasha",
+       "t": "我想喝水。",
+       "r": "Wǒ xiǎng hē shuǐ.",
+       "vi": "I would like water."
+      },
+      {
+       "who": "hange",
+       "t": "你吃米饭吗？",
+       "r": "Nǐ chī mǐfàn ma?",
+       "vi": "Do you eat rice?"
+      },
+      {
+       "who": "sasha",
+       "t": "吃，很好吃！",
+       "r": "Chī, hěn hǎochī!",
+       "vi": "Yes, it’s very tasty!"
+      }
+     ],
+     "grammar": {
+      "title": "想 / 要 and measure words",
+      "body": "**想** + verb = would like to: 我**想**喝水。\n**要** + noun = want (when ordering): 我**要**咖啡。\nNumber + **measure word** + noun: 一**杯**咖啡 (a cup of coffee), 一**个**苹果 (an apple).\n好吃 = tasty (food), 好喝 = tasty (drink)."
+     }
+    },
+    {
+     "id": "zh5",
+     "title": "家和时间",
+     "desc": "Family and days",
+     "words": [
+      {
+       "t": "爸爸",
+       "vi": "dad",
+       "e": "👨",
+       "r": "bàba"
+      },
+      {
+       "t": "妈妈",
+       "vi": "mom",
+       "e": "👩",
+       "r": "māma"
+      },
+      {
+       "t": "哥哥",
+       "vi": "older brother",
+       "e": "👦",
+       "r": "gēge"
+      },
+      {
+       "t": "姐姐",
+       "vi": "older sister",
+       "e": "👧",
+       "r": "jiějie"
+      },
+      {
+       "t": "今天",
+       "vi": "today",
+       "e": "📅",
+       "r": "jīntiān"
+      },
+      {
+       "t": "明天",
+       "vi": "tomorrow",
+       "e": "📆",
+       "r": "míngtiān"
+      },
+      {
+       "t": "家",
+       "vi": "home / family",
+       "e": "🏠",
+       "r": "jiā"
+      },
+      {
+       "t": "有",
+       "vi": "to have",
+       "e": "🤲",
+       "r": "yǒu"
+      },
+      {
+       "t": "几",
+       "vi": "how many (small number)",
+       "e": "🔢",
+       "r": "jǐ"
+      },
+      {
+       "t": "口",
+       "vi": "(measure word for family members); mouth",
+       "e": "👄",
+       "r": "kǒu"
+      },
+      {
+       "t": "个",
+       "vi": "(general measure word)",
+       "e": "🔸",
+       "r": "gè"
+      },
+      {
+       "t": "见",
+       "vi": "to see; to meet",
+       "e": "👀",
+       "r": "jiàn"
+      },
+      {
+       "t": "星期一",
+       "vi": "Monday",
+       "e": "📆",
+       "r": "xīngqīyī"
+      },
+      {
+       "t": "在",
+       "vi": "to be at; in",
+       "e": "📍",
+       "r": "zài"
+      }
+     ],
+     "phrases": [
+      {
+       "t": "我|有|一|个|哥哥",
+       "vi": "I have an older brother.",
+       "gloss": "I|have|one|(measure word)|older brother",
+       "r": "wǒ yǒu yí ge gēge"
+      },
+      {
+       "t": "今天|是|星期一",
+       "vi": "Today is Monday.",
+       "gloss": "today|is|Monday",
+       "r": "jīntiān shì xīngqīyī"
+      },
+      {
+       "t": "我|在|家",
+       "vi": "I am at home.",
+       "gloss": "I|am at|home",
+       "note": "**在** + place = to be at.",
+       "r": "wǒ zài jiā"
+      },
+      {
+       "t": "明天|见",
+       "vi": "See you tomorrow.",
+       "gloss": "tomorrow|see",
+       "r": "míngtiān jiàn"
+      }
+     ],
+     "dialogue": [
+      {
+       "who": "historia",
+       "t": "你家有几口人？",
+       "r": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "vi": "How many people are in your family?"
+      },
+      {
+       "who": "connie",
+       "t": "我家有四口人。",
+       "r": "Wǒ jiā yǒu sì kǒu rén.",
+       "vi": "There are four people in my family."
+      },
+      {
+       "who": "historia",
+       "t": "你有哥哥吗？",
+       "r": "Nǐ yǒu gēge ma?",
+       "vi": "Do you have an older brother?"
+      },
+      {
+       "who": "connie",
+       "t": "有，明天见！",
+       "r": "Yǒu, míngtiān jiàn!",
+       "vi": "Yes! See you tomorrow!"
+      }
+     ],
+     "grammar": {
+      "title": "有 and 在",
+      "body": "**有** = to have: 我**有**哥哥。 The negative is **没有** (never 不有): 我**没有**姐姐。\n**在** + place = to be at: 我**在**家。\nDays: 星期一 (Monday) … 星期六, 星期**天** / **日** (Sunday)."
+     }
+    }
+   ]
+  }
+ ]
+}
